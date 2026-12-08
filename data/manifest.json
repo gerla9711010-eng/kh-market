@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:37:56+08:00",
+ "generatedAt": "2026-12-08T13:38:02+08:00",
  "seasonsOk": [
   "110S1",
   "110S2",
@@ -178,7 +178,7 @@
   },
   {
    "district": "鳥松區",
-   "count": 2934,
+   "count": 2936,
    "years": [
     {
      "year": 2019,
@@ -217,14 +217,14 @@
     },
     {
      "year": 2026,
-     "count": 181,
+     "count": 183,
      "file": "kh/kh_鳥松區_2026.json"
     }
    ]
   },
   {
    "district": "苓雅區",
-   "count": 17905,
+   "count": 17906,
    "years": [
     {
      "year": 2014,
@@ -278,12 +278,12 @@
     },
     {
      "year": 2025,
-     "count": 1539,
+     "count": 1538,
      "file": "kh/kh_苓雅區_2025.json"
     },
     {
      "year": 2026,
-     "count": 1012,
+     "count": 1014,
      "file": "kh/kh_苓雅區_2026.json"
     }
    ]
@@ -349,7 +349,7 @@
     },
     {
      "year": 2023,
-     "count": 4671,
+     "count": 4670,
      "file": "kh/kh_楠梓區_2023.json"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
      "year": 2026,
-     "count": 1241,
+     "count": 1242,
      "file": "kh/kh_楠梓區_2026.json"
     }
    ]
@@ -437,7 +437,7 @@
   },
   {
    "district": "鳳山區",
-   "count": 25591,
+   "count": 25593,
    "years": [
     {
      "year": 1922,
@@ -501,7 +501,7 @@
     },
     {
      "year": 2026,
-     "count": 1227,
+     "count": 1229,
      "file": "kh/kh_鳳山區_2026.json"
     }
    ]
@@ -554,7 +554,7 @@
   },
   {
    "district": "橋頭區",
-   "count": 10676,
+   "count": 10677,
    "years": [
     {
      "year": 2017,
@@ -603,7 +603,7 @@
     },
     {
      "year": 2026,
-     "count": 291,
+     "count": 292,
      "file": "kh/kh_橋頭區_2026.json"
     }
    ]
@@ -1069,7 +1069,7 @@
   },
   {
    "district": "前金區",
-   "count": 6422,
+   "count": 6423,
    "years": [
     {
      "year": 2017,
@@ -1118,7 +1118,7 @@
     },
     {
      "year": 2026,
-     "count": 253,
+     "count": 254,
      "file": "kh/kh_前金區_2026.json"
     }
    ]
@@ -1360,7 +1360,7 @@
   },
   {
    "district": "大樹區",
-   "count": 1856,
+   "count": 1858,
    "years": [
     {
      "year": 2011,
@@ -1394,7 +1394,7 @@
     },
     {
      "year": 2024,
-     "count": 618,
+     "count": 620,
      "file": "kh/kh_大樹區_2024.json"
     },
     {
