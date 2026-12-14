@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<title>高雄實價行情</title>
+<title>高雄房市</title>
 <meta name="theme-color" content="#141317">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -32,7 +32,7 @@ header .dot{width:46px;height:46px;border-radius:12px;background:linear-gradient
 header b{font-size:25px; font-weight:800; display:block; letter-spacing:.02em;}
 header small{color:var(--muted); font-size:17px; font-weight:600;}
 
-.wrap{padding:0 16px 24px;}
+.wrap{padding:0 16px calc(120px + env(safe-area-inset-bottom));}
 .panel{display:none;}
 .panel.active{display:block;}
 
@@ -84,170 +84,113 @@ ul.plain{margin:8px 0; padding-left:22px; font-size:18.5px; line-height:1.85; co
   color:var(--gold); font-size:18px; font-weight:700; line-height:1.6;
 }
 .spin.hint small{display:block; margin-top:6px; font-size:14px; font-weight:600; color:var(--ink-soft); opacity:.85;}
+
+.big{font-size:31px;font-weight:800;line-height:1.3;margin:0 0 14px;}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;}
+.tiles div{background:var(--card2);border-radius:13px;padding:12px 6px;text-align:center;}
+.tiles b{display:block;font-size:25px;font-weight:800;line-height:1.25;white-space:nowrap;}
+.tiles span{font-size:15px;color:var(--ink-soft);font-weight:600;line-height:1.35;display:block;}
+.card h2{color:var(--ink);}
+svg{width:100%;display:block;} svg text{font-family:inherit;}
+table.t{width:100%;border-collapse:collapse;font-size:18px;font-variant-numeric:tabular-nums;}
+table.t th{font-size:14.5px;color:var(--muted);font-weight:700;text-align:right;padding:4px 3px;line-height:1.3;vertical-align:bottom;}
+table.t td{border-top:1px solid var(--border);padding:11px 3px;text-align:right;white-space:nowrap;}
+#stages th{white-space:nowrap;}
+table.t th:first-child,table.t td:first-child{text-align:left;font-weight:700;}
+#dist tr[data-d]{cursor:pointer;} #dist tr[data-d]:active{background:var(--card2);}
+#dist td:first-child{color:var(--gold);}
+.src{font-size:14.5px;color:var(--muted);text-align:center;margin:4px 0 18px;}
+details summary{cursor:pointer;color:var(--gold);font-weight:700;font-size:18px;margin-top:14px;}
 </style>
 </head>
 <body>
 
 <header>
   <div class="dot"></div>
-  <div><b>高雄實價行情</b><small>私人查詢工具 · 內政部實價登錄</small></div>
+  <div><b>高雄房市</b><small id="asOf"></small></div>
 </header>
 
 <div class="wrap">
 
-  <!-- 量能動態 -->
-  <div class="panel active" id="panel-macro">
+  <div class="panel active" id="panel-now">
     <div class="card">
-      <h2>全台 / 六都 成交量能動態</h2>
-      <div class="row">
-        <div class="field">
-          <label>範圍</label>
-          <select id="macroScope">
-            <option value="six">六都</option>
-            <option value="all">全部縣市</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>指標</label>
-          <select id="macroMetric">
-            <option value="count">成交量(筆)</option>
-            <option value="price">中位單價(萬/坪)</option>
-          </select>
-        </div>
-      </div>
+      <p class="big" id="headline"></p>
+      <div class="tiles" id="tiles"></div>
     </div>
     <div class="card">
-      <h2 id="macroChartTitle">近8季走勢</h2>
-      <canvas id="macroChart" height="180"></canvas>
+      <h2>房價怎麼走到這裡</h2>
+      <div id="idxChart"></div>
+      <table class="t" id="stages"></table>
     </div>
     <div class="card">
-      <h2>最新一季縣市快照</h2>
-      <div class="list" id="macroTable"></div>
+      <h2>各區近一年</h2>
+      <table class="t" id="dist"></table>
     </div>
-    <div class="updated" id="macroUpdated"></div>
+    <div class="src" id="src"></div>
   </div>
 
-  <!-- 高雄行情 -->
   <div class="panel" id="panel-kh">
     <div class="card">
-      <h2>篩選條件</h2>
       <div class="row">
         <div class="field" style="flex:1 1 100%;">
           <label>行政區</label>
           <select id="fDistrict"></select>
         </div>
-      </div>
-      <div class="row" style="margin-top:8px;">
         <div class="field" style="flex:1 1 100%;">
-          <label>門牌／路段搜尋</label>
-          <input type="text" id="fRoad" placeholder="例：博愛路　或　九如一路123號">
-          <div class="fieldhint">可只打路名，也可打到門牌號看單棟成交紀錄。巷弄可省略數字，例「興楠路73巷」。</div>
-        </div>
-        <div class="field">
-          <label>時間區間（起）</label>
-          <select id="fYearFrom"></select>
-        </div>
-        <div class="field">
-          <label>時間區間（迄）</label>
-          <select id="fYearTo"></select>
+          <label>路名或門牌</label>
+          <input type="text" id="fRoad" placeholder="博愛路　或　九如一路123號">
         </div>
       </div>
-      <label style="display:block; font-size:11px; color:var(--muted); font-weight:700; margin:10px 0 4px;">建物型態（可複選，不選＝全部）</label>
-      <div class="chiprow" id="fType"></div>
-      <div class="row" style="margin-top:10px;">
-        <div class="field">
-          <label>總價下限(萬)</label>
-          <input type="number" id="fPriceMin" placeholder="不限">
+      <div class="chiprow" id="fHand" style="margin-top:13px;"></div>
+      <div class="chiprow" id="fType" style="margin-top:11px;"></div>
+      <details>
+        <summary>更多條件</summary>
+        <div class="row" style="margin-top:10px;">
+          <div class="field"><label>年份（起）</label><select id="fYearFrom"></select></div>
+          <div class="field"><label>年份（迄）</label><select id="fYearTo"></select></div>
+          <div class="field"><label>總價下限（萬）</label><input type="number" id="fPriceMin" placeholder="不限"></div>
+          <div class="field"><label>總價上限（萬）</label><input type="number" id="fPriceMax" placeholder="不限"></div>
+          <div class="field"><label>坪數下限</label><input type="number" id="fAreaMin" placeholder="不限"></div>
+          <div class="field"><label>坪數上限</label><input type="number" id="fAreaMax" placeholder="不限"></div>
+          <div class="field"><label>屋齡下限</label><input type="number" id="fAgeMin" placeholder="不限"></div>
+          <div class="field"><label>屋齡上限</label><input type="number" id="fAgeMax" placeholder="不限"></div>
         </div>
-        <div class="field">
-          <label>總價上限(萬)</label>
-          <input type="number" id="fPriceMax" placeholder="不限">
-        </div>
-        <div class="field">
-          <label>坪數下限</label>
-          <input type="number" id="fAreaMin" placeholder="不限">
-        </div>
-        <div class="field">
-          <label>坪數上限</label>
-          <input type="number" id="fAreaMax" placeholder="不限">
-        </div>
-      </div>
-      <div class="row" style="margin-top:8px;">
-        <div class="field">
-          <label>屋齡下限</label>
-          <input type="number" id="fAgeMin" placeholder="不限">
-        </div>
-        <div class="field">
-          <label>屋齡上限</label>
-          <input type="number" id="fAgeMax" placeholder="不限">
-        </div>
-      </div>
-      <label style="display:flex; align-items:center; gap:6px; margin-top:10px; font-size:12.5px; color:var(--ink-soft); font-weight:600;">
-        <input type="checkbox" id="fExcludeParking" style="width:auto;"> 排除含車位交易
-      </label>
+        <label style="display:flex;align-items:center;gap:9px;margin-top:13px;font-size:18px;font-weight:600;">
+          <input type="checkbox" id="fExcludeParking" style="width:22px;height:22px;"> 排除含車位
+        </label>
+      </details>
     </div>
 
-    <div id="khLoading" class="spin hint">☝️ 請先在上方選擇「行政區」<small>選好之後，這裡就會出現統計摘要與成交案例</small></div>
+    <div id="khLoading" class="spin">選一個行政區</div>
     <div id="khResults" style="display:none;">
       <div class="card">
-        <h2>統計摘要</h2>
-        <div class="statgrid">
-          <div class="stat"><b id="stCount">-</b><span>符合筆數</span></div>
-          <div class="stat"><b id="stMedian">-</b><span>中位單價(萬/坪)</span></div>
-          <div class="stat"><b id="stAvgPrice">-</b><span>平均總價(萬)</span></div>
-          <div class="stat"><b id="stAvgArea">-</b><span>平均坪數</span></div>
+        <div class="tiles">
+          <div><b id="stMedian">-</b><span>單價中位數<br>萬/坪</span></div>
+          <div><b id="stPrice">-</b><span>總價中位數<br>萬</span></div>
+          <div><b id="stCount">-</b><span>成交筆數<br>&nbsp;</span></div>
         </div>
-        <div id="sampleWarn" class="warn" style="display:none;"></div>
       </div>
-      <div class="card">
-        <h2>單價趨勢（依季中位數，萬/坪）</h2>
-        <canvas id="trendChart" height="160"></canvas>
-      </div>
-      <div class="card">
-        <h2>單價分布</h2>
-        <canvas id="histChart" height="150"></canvas>
-      </div>
-      <div class="card">
-        <h2>路段行情排行（中位單價，萬/坪）</h2>
-        <div class="list" id="roadRank"></div>
-      </div>
-      <div class="card">
-        <h2>成交明細（最新在前）</h2>
-        <div class="list" id="txList"></div>
-      </div>
+      <div class="card"><h2>每季單價中位數（萬/坪）</h2><div id="trendChart"></div></div>
+      <div class="card"><h2>成交明細</h2><div class="list" id="txList"></div></div>
+      <div class="card"><h2>路段單價排行（5 筆以上）</h2><div class="list" id="roadRank"></div></div>
     </div>
-    <button class="loadmore" id="loadMoreYears" style="display:none;">載入更早年度資料</button>
-    <div class="updated" id="khUpdated"></div>
+    <button class="loadmore" id="loadMoreYears" style="display:none;">載入更早年度</button>
   </div>
 
-  <!-- 說明 -->
-  <div class="panel" id="panel-info">
+  <div class="panel" id="panel-macro">
     <div class="card">
-      <h2>資料來源</h2>
-      <p class="lead">內政部不動產交易實價查詢服務網（plvr.land.moi.gov.tw）官方開放資料批次下載，每季公告，非即時逐筆資料。</p>
-      <div class="updated" id="infoUpdated" style="margin:0;"></div>
+      <div class="row"><div class="field"><select id="macroScope">
+        <option value="six">六都</option><option value="all">全部縣市</option></select></div></div>
     </div>
-    <div class="card">
-      <h2>統計數字是輔助判斷，不是絕對行情</h2>
-      <ul class="plain">
-        <li>已剔除含車位、含增建、關係人交易等特殊交易的「單價」計算基準（總價已扣除車位價再除坪數），但仍標記出來，可自行排除</li>
-        <li>樣本數過少（少於5筆）的路段/區間會標示「樣本不足」，僅供參考，不建議直接引用當作行情依據</li>
-        <li>預售與中古分開標記（src欄位），兩者價格基礎不同，不應直接混合比較</li>
-        <li>實際成交仍需人工複核，本工具僅加速篩選與趨勢判讀</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h2>擴充</h2>
-      <p class="lead">全台/六都量能動態已內建。要加開其他縣市的「細部行情層」（可篩選路段/型態等），跟 Claude 說一聲即可加開，不用重做這個工具。</p>
-    </div>
+    <div class="card"><h2 id="macroTitle"></h2><table class="t" id="macroTable"></table></div>
   </div>
 
 </div>
 
 <div class="tabbar">
-  <button class="tabbtn active" data-panel="macro"><span class="ic">📊</span>量能動態</button>
-  <button class="tabbtn" data-panel="kh"><span class="ic">🏙️</span>高雄行情</button>
-  <button class="tabbtn" data-panel="info"><span class="ic">ℹ️</span>說明</button>
+  <button class="tabbtn active" data-panel="now"><span class="ic">📈</span>市況</button>
+  <button class="tabbtn" data-panel="kh"><span class="ic">🔍</span>查成交</button>
+  <button class="tabbtn" data-panel="macro"><span class="ic">🗺️</span>各縣市</button>
 </div>
 
 <script>
@@ -255,23 +198,24 @@ ul.plain{margin:8px 0; padding-left:22px; font-size:18.5px; line-height:1.85; co
 "use strict";
 
 var DATA = "./data/";
-var state = { manifest:null, macro:null, khLoadedYears:{}, khRecords:[], currentDistrictYearsLoaded:[] };
+var state = { manifest:null, macro:null, khRecords:[], currentDistrictYearsLoaded:[] };
 
 function $(id){ return document.getElementById(id); }
-function fmt1(n){ return (Math.round(n*10)/10).toLocaleString('zh-TW'); }
+function fmt1(n){ return (Math.round(n*10)/10).toLocaleString('zh-TW',{minimumFractionDigits:1}); }
 function fmt0(n){ return Math.round(n).toLocaleString('zh-TW'); }
+function chg(v){ return v==null ? '—' : v===0 ? '持平' : (v>0?'▲ ':'▼ ')+Math.abs(v).toFixed(1)+'%'; }
+function rocD(d){ return (d.slice(0,4)-1911)+d.slice(4).replace(/-/g,'/'); }
+function roc(q){ return (q.slice(0,4)-1911)+'Q'+q.slice(5); }
 
-// ---------- tabs ----------
+function showPanel(name){
+  document.querySelectorAll('.tabbtn').forEach(function(b){ b.classList.toggle('active', b.dataset.panel===name); });
+  document.querySelectorAll('.panel').forEach(function(p){ p.classList.toggle('active', p.id==='panel-'+name); });
+  window.scrollTo(0,0);
+}
 document.querySelectorAll('.tabbtn').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    document.querySelectorAll('.tabbtn').forEach(function(b){ b.classList.remove('active'); });
-    document.querySelectorAll('.panel').forEach(function(p){ p.classList.remove('active'); });
-    btn.classList.add('active');
-    $('panel-' + btn.dataset.panel).classList.add('active');
-  });
+  btn.addEventListener('click', function(){ showPanel(btn.dataset.panel); });
 });
 
-// ---------- fetch helpers ----------
 function getJSON(path){
   return fetch(path).then(function(r){
     if(!r.ok) throw new Error('fetch fail ' + path);
@@ -279,135 +223,86 @@ function getJSON(path){
   });
 }
 
-// ---------- canvas mini chart helpers ----------
-function setupCanvas(cv){
-  var ratio = window.devicePixelRatio || 1;
-  var w = cv.clientWidth || 320, h = cv.height;
-  cv.width = w * ratio; cv.height = h * ratio;
-  var ctx = cv.getContext('2d');
-  ctx.setTransform(ratio,0,0,ratio,0,0);
-  ctx.clearRect(0,0,w,h);
-  return { ctx:ctx, w:w, h:h };
-}
-function drawBarLine(cv, labels, bars, line, colors){
-  var s = setupCanvas(cv), ctx=s.ctx, w=s.w, h=s.h;
-  var padL=34, padB=20, padT=10, padR=8;
-  var plotW = w-padL-padR, plotH = h-padT-padB;
-  var maxBar = Math.max.apply(null, bars.concat([1]));
-  var maxLine = Math.max.apply(null, line.concat([1]));
-  var n = labels.length;
-  var bw = plotW/n*0.55;
-  ctx.strokeStyle = 'rgba(236,231,216,.15)'; ctx.lineWidth=1;
-  ctx.beginPath(); ctx.moveTo(padL, padT); ctx.lineTo(padL, padT+plotH); ctx.lineTo(padL+plotW, padT+plotH); ctx.stroke();
-  ctx.fillStyle = colors.bar;
-  for(var i=0;i<n;i++){
-    var x = padL + (i+0.5)*(plotW/n) - bw/2;
-    var bh = (bars[i]/maxBar)*plotH;
-    ctx.fillRect(x, padT+plotH-bh, bw, bh);
-  }
-  ctx.strokeStyle = colors.line; ctx.lineWidth=2; ctx.beginPath();
-  for(var j=0;j<n;j++){
-    var lx = padL + (j+0.5)*(plotW/n);
-    var ly = padT + plotH - (line[j]/maxLine)*plotH;
-    if(j===0) ctx.moveTo(lx,ly); else ctx.lineTo(lx,ly);
-  }
-  ctx.stroke();
-  ctx.fillStyle = 'rgba(236,231,216,.55)'; ctx.font='10px sans-serif'; ctx.textAlign='center';
-  var step = Math.ceil(n/6);
-  for(var k=0;k<n;k+=step){
-    var tx = padL + (k+0.5)*(plotW/n);
-    ctx.fillText(labels[k], tx, h-6);
-  }
-}
-function drawHist(cv, buckets, labels){
-  var s = setupCanvas(cv), ctx=s.ctx, w=s.w, h=s.h;
-  var padL=8, padB=20, padT=10, padR=8;
-  var plotW=w-padL-padR, plotH=h-padT-padB;
-  var maxV = Math.max.apply(null, buckets.concat([1]));
-  var n = buckets.length;
-  var bw = plotW/n*0.82;
-  ctx.fillStyle = '#D9AE5C';
-  for(var i=0;i<n;i++){
-    var x = padL + i*(plotW/n) + (plotW/n-bw)/2;
-    var bh = (buckets[i]/maxV)*plotH;
-    ctx.fillRect(x, padT+plotH-bh, bw, bh);
-  }
-  ctx.fillStyle='rgba(236,231,216,.5)'; ctx.font='9px sans-serif'; ctx.textAlign='center';
-  var step = Math.ceil(n/5);
-  for(var k=0;k<n;k+=step){
-    var tx = padL + k*(plotW/n) + (plotW/n)/2;
-    ctx.fillText(labels[k], tx, h-6);
-  }
+// ================= 折線圖（單一數列；zones＝政策分段） =================
+function lineChart(el, pts, zones){
+  var W=360, H=zones?232:170, L=10, R=12, T=zones?50:26, B=24, n=pts.length;
+  if(!n){ el.innerHTML=''; return; }
+  var v=pts.map(function(p){return p.v;}), lo=Math.min.apply(null,v), hi=Math.max.apply(null,v), pad=Math.max((hi-lo)*.12,.5);
+  lo-=pad; hi+=pad;
+  var x=function(i){ return n<2 ? W/2 : L+12+(W-L-R-24)*i/(n-1); }, y=function(a){ return T+(H-T-B)*(hi-a)/(hi-lo); };
+  var s='';
+  (zones||[]).forEach(function(z,k){
+    var a=x(z.a), b=x(z.b), c=(a+b)/2;
+    s+='<rect x="'+a+'" y="8" width="'+(b-a-2)+'" height="'+(H-B-8)+'" rx="4" fill="rgba(236,234,242,'+(k%2?.10:.05)+')"/>'+
+       '<text x="'+c+'" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#C6C4CF">'+z.tag+'</text>'+
+       '<text x="'+c+'" y="43" text-anchor="middle" font-size="14.5" font-weight="800" fill="#ECEAF2">'+z.txt+'</text>';
+  });
+  s+='<polyline fill="none" stroke="#E0B96A" stroke-width="2.5" stroke-linejoin="round" points="'+
+     pts.map(function(p,i){ return x(i)+','+y(p.v); }).join(' ')+'"/>';
+  var step=Math.ceil(n/5);
+  pts.forEach(function(p,i){
+    var end=i===n-1, mark=zones ? zones.some(function(z){return z.a===i||z.b===i;}) : (i===0||end||p.v===Math.max.apply(null,v));
+    if(mark) s+='<circle cx="'+x(i)+'" cy="'+y(p.v)+'" r="5" fill="#E0B96A" stroke="#26252D" stroke-width="2"/>';
+    if(mark && !zones) s+='<text x="'+x(i)+'" y="'+(y(p.v)-11)+'" text-anchor="'+(end&&n>1?'end':i?'middle':'start')+'" font-size="14" font-weight="700" fill="#ECEAF2">'+p.v.toFixed(1)+'</text>';
+    if((n-1-i)%step===0) s+='<text x="'+x(i)+'" y="'+(H-6)+'" text-anchor="middle" font-size="12" fill="#9896A3">'+p.q+'</text>';
+    s+='<rect x="'+(x(i)-9)+'" y="'+T+'" width="18" height="'+(H-T-B)+'" fill="transparent"><title>'+p.q+'　'+p.tip+'</title></rect>';
+  });
+  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img">'+s+'</svg>';
 }
 
-// ================= MACRO =================
+// ================= 市況 =================
+function renderNow(m){
+  var h=m.headline, Q=m.quarters, last=Q[Q.length-1], at={};
+  Q.forEach(function(q,i){ at[q.q]=i; });
+  var mon={1:'1～3月',2:'4～6月',3:'7～9月',4:'10～12月'}[last.q.slice(5)];
+  $('asOf').textContent='成交登記到 '+rocD(m.registeredUntil);
+  $('headline').innerHTML=h.price+'<br>'+h.volume;
+  $('tiles').innerHTML=
+    '<div><b>'+last.m.toFixed(1)+'</b><span>萬/坪<br>'+mon+'</span></div>'+
+    '<div><b>'+chg(m.year)+'</b><span>同一棟樓<br>近一年</span></div>'+
+    '<div><b>'+fmt0(last.n)+'</b><span>'+mon+'成交<br>去年 '+fmt0(m.lastYearN)+'</span></div>';
+  var zt=function(v){ return Math.abs(v)<1 ? '持平' : (v>0?'漲 ':'跌 ')+Math.abs(v).toFixed(0)+'%'; };
+  lineChart($('idxChart'), Q.map(function(q){ return {q:roc(q.q), v:q.i, tip:'指數 '+q.i+'，'+q.n+' 筆'}; }),
+    m.stages.map(function(s){ return {a:at[s.a], b:at[s.b], tag:s.tag, txt:zt(s.price)}; }));
+  $('stages').innerHTML='<tr><th>政策</th><th>之後房價</th><th>每季成交</th></tr>'+m.stages.map(function(s){
+    return '<tr><td>'+rocD(s.when)+' '+s.why+'</td><td>'+zt(s.price)+'</td><td>'+fmt0(s.avg_n)+'</td></tr>'; }).join('');
+  var D=m.districts.slice().sort(function(a,b){ return (a.c==null?9:a.c)-(b.c==null?9:b.c); });
+  $('dist').innerHTML='<tr><th>行政區</th><th>房價</th><th>萬/坪</th><th>二手<br>成交</th><th>新屋<br>交屋</th></tr>'+D.map(function(d){
+    return '<tr data-d="'+d.d+'"><td>'+d.d.replace('區','')+'</td><td>'+chg(d.c)+'</td><td>'+d.up.toFixed(1)+'</td><td>'+fmt0(d.n)+'</td><td>'+fmt0(d.nh)+'</td></tr>'; }).join('');
+  $('dist').querySelectorAll('tr[data-d]').forEach(function(tr){ tr.addEventListener('click', function(){
+    showPanel('kh'); $('fDistrict').value=tr.dataset.d; $('fDistrict').dispatchEvent(new Event('change')); }); });
+  $('src').textContent='內政部實價登錄・二手住宅大樓・房價以同一棟樓比較';
+}
+
+// ================= 各縣市 =================
 function renderMacro(){
-  var macro = state.macro;
-  if(!macro || !macro.length) return;
-  var scope = $('macroScope').value;
-  var metric = $('macroMetric').value;
-  var six = state.manifest.sixCities;
-  var cityNames = state.manifest.cityNames;
-  var byCity = {};
-  macro.forEach(function(m){
-    if(scope==='six' && six.indexOf(m.city)===-1) return;
-    (byCity[m.city] = byCity[m.city]||[]).push(m);
-  });
-  // pick top city by latest count to chart as headline trend (or aggregate six cities sum)
-  var seasons = Array.from(new Set(macro.map(function(m){return m.season;}))).sort();
-  var lastN = seasons.slice(-8);
-  var aggCount = lastN.map(function(se){
-    var sum=0;
-    Object.keys(byCity).forEach(function(c){
-      var rec = byCity[c].find(function(x){return x.season===se;});
-      if(rec) sum += rec.count;
-    });
-    return sum;
-  });
-  var aggPriceList = lastN.map(function(se){
-    var vals=[];
-    Object.keys(byCity).forEach(function(c){
-      var rec = byCity[c].find(function(x){return x.season===se;});
-      if(rec) vals.push(rec.medianUnitPing);
-    });
-    vals.sort(function(a,b){return a-b;});
-    return vals.length ? vals[Math.floor(vals.length/2)] : 0;
-  });
-  $('macroChartTitle').textContent = (scope==='six'?'六都':'全部縣市') + ' 近' + lastN.length + '季走勢（長條=總成交量，線=各都中位單價中位數）';
-  drawBarLine($('macroChart'), lastN, metric==='count'?aggCount:aggCount, metric==='count'?aggPriceList:aggPriceList, {bar:'rgba(217,174,92,.55)', line:'#7FB8D9'});
-
-  // latest snapshot table
-  var latestSeason = seasons[seasons.length-1];
-  var prevSeason = seasons[seasons.length-2];
-  var rows = Object.keys(byCity).map(function(c){
-    var cur = byCity[c].find(function(x){return x.season===latestSeason;});
-    var prev = prevSeason ? byCity[c].find(function(x){return x.season===prevSeason;}) : null;
-    return { city:c, name:cityNames[c], cur:cur, prev:prev };
-  }).filter(function(r){ return r.cur; });
-  rows.sort(function(a,b){ return b.cur.count - a.cur.count; });
-  var html = rows.map(function(r){
-    var chg = r.prev ? ((r.cur.medianUnitPing - r.prev.medianUnitPing)/r.prev.medianUnitPing*100) : null;
-    var chgTxt = chg===null ? '' : (chg>=0?'+':'') + fmt1(chg) + '%';
-    var chgColor = chg===null ? 'var(--muted)' : (chg>=0?'var(--green)':'var(--red)');
-    return '<div class="row-item"><div class="top"><span>'+r.name+'</span><span>'+r.cur.count+' 筆</span></div>' +
-      '<div class="sub">中位單價 '+fmt1(r.cur.medianUnitPing)+' 萬/坪　<span style="color:'+chgColor+'">'+chgTxt+'（較上季）</span></div></div>';
-  }).join('');
-  $('macroTable').innerHTML = html || '<div class="row-item sub">無資料</div>';
-  $('macroUpdated').textContent = '資料統計至 ' + latestSeason + '　更新於 ' + (state.manifest.generatedAt||'').slice(0,10);
-  $('infoUpdated').textContent = '最後更新：' + (state.manifest.generatedAt||'').slice(0,10) + '（含 ' + seasons[0] + ' ~ ' + latestSeason + '）';
+  var M=state.macro, six=state.manifest.sixCities, names=state.manifest.cityNames, all=$('macroScope').value==='all';
+  var ss=Array.from(new Set(M.map(function(m){return m.season;}))).sort(), cur=ss[ss.length-1], ly=(cur.slice(0,3)-1)+cur.slice(3);
+  var get=function(c,s){ return M.find(function(m){ return m.city===c && m.season===s; }); };
+  $('macroTitle').textContent=cur.replace('S','年第')+'季（登記）';
+  $('macroTable').innerHTML='<tr><th>縣市</th><th>成交筆數</th><th>比去年</th><th>萬/坪</th></tr>'+
+    Object.keys(names).filter(function(c){ return (all||six.indexOf(c)>=0) && get(c,cur); })
+    .sort(function(a,b){ return get(b,cur).count-get(a,cur).count; }).map(function(c){
+      var a=get(c,cur), b=get(c,ly);
+      return '<tr><td>'+names[c]+'</td><td>'+fmt0(a.count)+'</td><td>'+(b?chg((a.count/b.count-1)*100):'—')+'</td><td>'+a.medianUnitPing.toFixed(1)+'</td></tr>'; }).join('');
 }
 $('macroScope').addEventListener('change', renderMacro);
-$('macroMetric').addEventListener('change', renderMacro);
 
-// ================= KAOHSIUNG DETAIL =================
+// ================= 查成交 =================
 var BUILDING_TYPES = ['住宅大樓','華廈','公寓','透天厝','套房','店面','廠辦','其他'];
-var selectedTypes = new Set();
+var selectedTypes = new Set(), hand = '二手';
 
 function initKhFilters(){
   var districts = state.manifest.districts.slice().sort(function(a,b){ return b.count-a.count; });
-  $('fDistrict').innerHTML = '<option value="">請選擇…</option>' + districts.map(function(d){
-    return '<option value="'+d.district+'">'+d.district+'（'+d.count+'筆）</option>';
+  $('fDistrict').innerHTML = '<option value="">請選擇</option>' + districts.map(function(d){
+    return '<option value="'+d.district+'">'+d.district+'</option>';
   }).join('');
+  $('fHand').innerHTML = ['二手','新屋','預售','全部'].map(function(t){
+    return '<span class="chip'+(t===hand?' on':'')+'" data-t="'+t+'">'+t+'</span>'; }).join('');
+  $('fHand').querySelectorAll('.chip').forEach(function(c){ c.addEventListener('click', function(){
+    hand=c.dataset.t;
+    $('fHand').querySelectorAll('.chip').forEach(function(x){ x.classList.toggle('on', x===c); });
+    applyFilters(); }); });
 
   var typeWrap = $('fType');
   typeWrap.innerHTML = BUILDING_TYPES.map(function(t){
@@ -466,39 +361,26 @@ $('fDistrict').addEventListener('change', function(){
   var d = this.value;
   selectedTypes.clear();
   document.querySelectorAll('#fType .chip').forEach(function(c){ c.classList.remove('on'); });
-  $('fRoad').value=''; $('fPriceMin').value=''; $('fPriceMax').value='';
-  $('fAreaMin').value=''; $('fAreaMax').value=''; $('fAgeMin').value=''; $('fAgeMax').value='';
+  ['fRoad','fPriceMin','fPriceMax','fAreaMin','fAreaMax','fAgeMin','fAgeMax'].forEach(function(id){ $(id).value=''; });
   $('fExcludeParking').checked=false;
-  if(!d){
-    $('khResults').style.display='none';
-    $('khLoading').style.display='block';
-    $('khLoading').classList.add('hint');
-    $('khLoading').innerHTML='☝️ 請先在上方選擇「行政區」<small>選好之後，這裡就會出現統計摘要與成交案例</small>';
-    $('loadMoreYears').style.display='none';
-    return;
-  }
   $('khResults').style.display='none';
   $('khLoading').style.display='block';
-  $('khLoading').classList.remove('hint');
-  $('khLoading').textContent='載入 '+d+' 近2年資料中…';
+  if(!d){ $('khLoading').textContent='選一個行政區'; $('loadMoreYears').style.display='none'; return; }
+  $('khLoading').textContent='載入中…';
   loadDistrictRecentYears(d, 2).then(function(recs){
     state.khRecords = recs;
-    var info = districtInfo(d);
-    var allYears = info.years.map(function(y){return y.year;});
+    var allYears = districtInfo(d).years.map(function(y){return y.year;}).sort(function(a,b){return a-b;});
     var loadedYears = state.currentDistrictYearsLoaded;
-    var yearOpts = allYears.sort(function(a,b){return a-b;});
-    $('fYearFrom').innerHTML = yearOpts.map(function(y){return '<option value="'+y+'">'+y+'</option>';}).join('');
-    $('fYearTo').innerHTML = yearOpts.map(function(y){return '<option value="'+y+'">'+y+'</option>';}).join('');
+    var opts = allYears.map(function(y){return '<option value="'+y+'">'+(y-1911)+' 年</option>';}).join('');
+    $('fYearFrom').innerHTML = opts; $('fYearTo').innerHTML = opts;
     $('fYearFrom').value = Math.min.apply(null, loadedYears);
-    $('fYearTo').value = Math.max.apply(null, yearOpts);
+    $('fYearTo').value = Math.max.apply(null, allYears);
     $('loadMoreYears').style.display = (loadedYears.length < allYears.length) ? 'block' : 'none';
+    $('loadMoreYears').textContent = '載入更早年度';
     $('khLoading').style.display='none';
     $('khResults').style.display='block';
     applyFilters();
-  }).catch(function(e){
-    $('khLoading').classList.remove('hint');
-    $('khLoading').textContent = '載入失敗，請檢查網路後重試。('+e.message+')';
-  });
+  }).catch(function(e){ $('khLoading').textContent = '載入失敗，請檢查網路後重試'; });
 });
 
 $('loadMoreYears').addEventListener('click', function(){
@@ -557,7 +439,8 @@ function applyFilters(){
       if(!isNaN(ageMin) && age < ageMin) return false;
       if(!isNaN(ageMax) && age > ageMax) return false;
     }
-    if(exclParking && r.flags.indexOf('含車位') !== -1) return false;
+    if(exclParking && r.pk) return false;
+    if(hand!=='全部' && r.h!==hand) return false;
     return true;
   });
 
@@ -572,69 +455,30 @@ function median(arr){
 }
 
 function renderKhResults(list){
-  $('stCount').textContent = list.length;
-  var ups = list.map(function(r){return r.up;});
-  var tps = list.map(function(r){return r.tp;});
-  var areas = list.map(function(r){return r.area;});
-  $('stMedian').textContent = list.length ? fmt1(median(ups)) : '-';
-  $('stAvgPrice').textContent = list.length ? fmt1(tps.reduce(function(a,b){return a+b;},0)/tps.length) : '-';
-  $('stAvgArea').textContent = list.length ? fmt1(areas.reduce(function(a,b){return a+b;},0)/areas.length) : '-';
+  $('stCount').textContent = fmt0(list.length);
+  $('stMedian').textContent = list.length ? fmt1(median(list.map(function(r){return r.up;}))) : '-';
+  $('stPrice').textContent = list.length ? fmt0(median(list.map(function(r){return r.tp;}))) : '-';
 
-  var warnEl = $('sampleWarn');
-  if(list.length>0 && list.length<5){
-    warnEl.style.display='block';
-    warnEl.textContent = '樣本數僅 '+list.length+' 筆，統計數字容易受單一交易影響，僅供參考，不建議直接當作行情依據。';
-  } else { warnEl.style.display='none'; }
-
-  // trend by quarter
   var byQ = {};
   list.forEach(function(r){ (byQ[r.q]=byQ[r.q]||[]).push(r.up); });
-  var qs = Object.keys(byQ).sort();
-  var qLabels = qs.map(function(q){ return q.replace(/^\d{4}/, function(y){return y.slice(2);}); });
-  var qMed = qs.map(function(q){ return median(byQ[q]); });
-  var qCount = qs.map(function(q){ return byQ[q].length; });
-  if(qs.length){ drawBarLine($('trendChart'), qLabels, qCount, qMed, {bar:'rgba(127,184,217,.4)', line:'#D9AE5C'}); }
-  else { setupCanvas($('trendChart')); }
+  lineChart($('trendChart'), Object.keys(byQ).sort().filter(function(q){ return byQ[q].length>=3; }).map(function(q){
+    return {q:roc(q), v:median(byQ[q]), tip:median(byQ[q]).toFixed(1)+' 萬/坪，'+byQ[q].length+' 筆'}; }));
 
-  // histogram of unit price
-  if(ups.length){
-    var minU = Math.min.apply(null,ups), maxU = Math.max.apply(null,ups);
-    var bucketsN = 8;
-    var span = Math.max(maxU-minU, 0.1);
-    var buckets = new Array(bucketsN).fill(0);
-    ups.forEach(function(u){
-      var idx = Math.min(bucketsN-1, Math.floor((u-minU)/span*bucketsN));
-      buckets[idx]++;
-    });
-    var histLabels = buckets.map(function(_,i){ return fmt0(minU + (i+0.5)*span/bucketsN); });
-    drawHist($('histChart'), buckets, histLabels);
-  } else { setupCanvas($('histChart')); }
-
-  // road ranking
   var byRoad = {};
   list.forEach(function(r){ if(r.rd){ (byRoad[r.rd]=byRoad[r.rd]||[]).push(r.up); } });
-  var roadRows = Object.keys(byRoad).map(function(rd){
+  $('roadRank').innerHTML = Object.keys(byRoad).filter(function(rd){ return byRoad[rd].length>=5; }).map(function(rd){
     return { rd:rd, n:byRoad[rd].length, med: median(byRoad[rd]) };
-  }).sort(function(a,b){ return b.med - a.med; }).slice(0,15);
-  $('roadRank').innerHTML = roadRows.map(function(r){
-    var lowN = r.n < 5;
-    return '<div class="row-item"><div class="top"><span>'+r.rd+'</span><span>'+fmt1(r.med)+' 萬/坪</span></div>' +
-      '<div class="sub">'+r.n+' 筆'+(lowN?' <span class="tag warn2">樣本不足</span>':'')+'</div></div>';
+  }).sort(function(a,b){ return b.med - a.med; }).slice(0,15).map(function(r){
+    return '<div class="row-item"><div class="top"><span>'+r.rd+'</span><span>'+fmt1(r.med)+' 萬/坪</span></div><div class="sub">'+r.n+' 筆</div></div>';
   }).join('') || '<div class="row-item sub">無資料</div>';
 
-  // transaction list (latest 60)
-  var sorted = list.slice().sort(function(a,b){ return b.q.localeCompare(a.q); }).slice(0,60);
-  $('txList').innerHTML = sorted.map(function(r){
-    var flagsHtml = r.flags.map(function(f){ return '<span class="tag">'+f+'</span>'; }).join('');
-    var laTxt = (r.ty==='透天厝' && r.la) ? '　地坪'+fmt1(r.la)+'坪' : '';
-    return '<div class="row-item"><div class="top"><span>'+r.d+' '+(r.rd||'')+'</span><span>'+fmt0(r.tp)+' 萬</span></div>' +
-      (r.ad ? '<div class="addr">'+r.ad+'</div>' : '') +
-      '<div class="sub">'+r.q+'　'+r.ty+'（'+r.src+'）　'+fmt1(r.area)+'坪'+laTxt+'　'+fmt1(r.up)+'萬/坪'+ageLabel(r.age)+'</div>' +
-      (flagsHtml? '<div>'+flagsHtml+'</div>' : '') + '</div>';
-  }).join('') || '<div class="row-item sub">無符合條件的交易紀錄</div>';
-
-  var d = $('fDistrict').value;
-  $('khUpdated').textContent = d ? ('資料統計至 '+(state.manifest.generatedAt||'').slice(0,10)+'　目前已載入 '+state.currentDistrictYearsLoaded.length+' 個年度') : '';
+  $('txList').innerHTML = list.slice().sort(function(a,b){ return b.dt.localeCompare(a.dt); }).slice(0,60).map(function(r){
+    var laTxt = (r.ty==='透天厝' && r.la) ? '　地坪'+fmt1(r.la) : '';
+    return '<div class="row-item"><div class="top"><span>'+(r.ad||r.rd||'')+'</span><span style="white-space:nowrap">'+fmt0(r.tp)+' 萬</span></div>' +
+      '<div class="sub">'+rocD(r.dt)+'　'+fmt1(r.up)+' 萬/坪　'+fmt1(r.area)+' 坪'+laTxt+'</div>' +
+      '<div class="sub">'+r.h+'・'+r.ty+(/^\d+$/.test(r.fl)&&r.ty!=='透天厝'?'　'+r.fl+'/'+r.tf+'樓':'')+(r.h==='預售'?'':ageLabel(r.age))+(r.cn?'・'+r.cn:'')+'</div>' +
+      (r.flags.length ? '<div>'+r.flags.map(function(f){ return '<span class="tag">'+f+'</span>'; }).join('')+'</div>' : '') + '</div>';
+  }).join('') || '<div class="row-item sub">沒有符合的成交</div>';
 }
 
 // ---------- boot ----------
@@ -644,13 +488,14 @@ if('serviceWorker' in navigator){
 
 Promise.all([
   getJSON(DATA+'manifest.json'),
-  getJSON(DATA+'macro.json')
+  getJSON(DATA+'macro.json'),
+  getJSON(DATA+'market.json')
 ]).then(function(res){
   state.manifest = res[0];
   state.macro = res[1];
+  renderNow(res[2]);
   renderMacro();
   initKhFilters();
-  $('infoUpdated').textContent = '最後更新：' + (state.manifest.generatedAt||'').slice(0,10);
 }).catch(function(e){
   document.body.insertAdjacentHTML('afterbegin', '<div style="padding:20px;color:#E2707A;">資料載入失敗：'+e.message+'</div>');
 });

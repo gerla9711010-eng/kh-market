@@ -9,7 +9,8 @@ const CORE_FILES = [
   './icon-512.png',
   './apple-touch-icon.png',
   './data/manifest.json',
-  './data/macro.json'
+  './data/macro.json',
+  './data/market.json'
 ];
 
 self.addEventListener('install', (event) => {
