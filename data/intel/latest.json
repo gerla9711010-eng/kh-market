@@ -1,67 +1,70 @@
 {
- "generatedAt": "2026-12-08T09:55:12",
- "weekStart": "2026-11-30",
- "weekEnd": "2026-12-06",
+ "generatedAt": "2026-12-15T09:55:16",
+ "weekStart": "2026-12-07",
+ "weekEnd": "2026-12-13",
  "summary": {
-  "count": 96,
+  "count": 111,
   "wow": [
+   111,
    96,
-   122,
-   -26,
-   -21.311475409836063
+   15,
+   15.625
   ],
   "byType": {
-   "大樓": 46,
-   "透天": 20,
-   "土地": 10,
-   "公寓": 8,
-   "華廈": 8,
-   "廠房": 3,
+   "大樓": 62,
+   "透天": 18,
+   "公寓": 13,
+   "土地": 9,
+   "華廈": 7,
+   "廠房": 1,
    "其他": 1
   },
   "byDistrict": {
-   "三民區": 18,
-   "鳳山區": 12,
-   "左營區": 11,
-   "苓雅區": 10,
-   "楠梓區": 8,
-   "鼓山區": 6,
-   "仁武區": 5,
-   "岡山區": 4,
+   "三民區": 24,
+   "鳳山區": 13,
+   "前鎮區": 10,
+   "左營區": 9,
+   "苓雅區": 9,
+   "楠梓區": 7,
    "小港區": 4,
-   "前鎮區": 3,
-   "新興區": 3,
-   "大社區": 2,
+   "鼓山區": 4,
+   "鳥松區": 4,
+   "橋頭區": 3,
+   "岡山區": 3,
+   "仁武區": 3,
    "前金區": 2,
    "大寮區": 1,
-   "湖內區": 1,
-   "鳥松區": 1,
-   "路竹區": 1,
-   "橋頭區": 1,
-   "林園區": 1,
+   "燕巢區": 1,
+   "阿蓮區": 1,
+   "大社區": 1,
+   "鹽埕區": 1,
+   "旗津區": 1,
+   "新興區": 1,
    "梓官區": 1,
-   "燕巢區": 1
+   "路竹區": 1,
+   "歸仁區": 1,
+   "佳里區": 1
   },
   "priceBuckets": [
    {
     "label": "<1000",
-    "n": 57
+    "n": 71
    },
    {
     "label": "1000-1500",
-    "n": 19
+    "n": 24
    },
    {
     "label": "1500-2000",
-    "n": 8
+    "n": 7
    },
    {
     "label": "2000-3000",
-    "n": 5
+    "n": 4
    },
    {
     "label": "3000-4000",
-    "n": 5
+    "n": 3
    },
    {
     "label": "4000+",
@@ -71,949 +74,1099 @@
  },
  "records": [
   {
-   "dealDate": "2026-11-30",
+   "dealDate": "2026-12-07",
+   "district": "三民區",
+   "community": "鑫空樹",
+   "ptype": "大樓",
+   "totalPrice": 965.0,
+   "location": "鑫空樹 | 高雄市三民區建工路【鑫空樹】A11棟24樓 成交單價 0萬 成交總價 965萬",
+   "area": 31.78
+  },
+  {
+   "dealDate": "2026-12-07",
+   "district": "小港區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 300.0,
+   "location": "高雄市小港區平和二路43巷7弄002-050號 成交單價 11.36萬 成交總價 300萬",
+   "years": 48.2,
+   "area": 26.41
+  },
+  {
+   "dealDate": "2026-12-07",
+   "district": "前鎮區",
+   "community": "復興國宅東區",
+   "ptype": "大樓",
+   "totalPrice": 360.0,
+   "location": "復興國宅東區 | 高雄市前鎮區民權二路602-650號 成交單價 11.31萬 成交總價 360萬",
+   "years": 43.5,
+   "area": 31.82
+  },
+  {
+   "dealDate": "2026-12-07",
+   "district": "三民區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1500.0,
+   "location": "高雄市三民區新民路163巷002-050號 成交單價 69.38萬 成交總價 1500萬",
+   "years": 53.8,
+   "area": 21.62
+  },
+  {
+   "dealDate": "2026-12-07",
    "district": "左營區",
-   "community": "博愛大廈",
+   "community": "NeXT21",
    "ptype": "大樓",
    "totalPrice": 1350.0,
-   "location": "博愛大廈 | 高雄市左營區博愛二路422巷002-050號 成交單價 0萬 成交總價 1350萬",
-   "years": 28.8,
-   "area": 43.35
+   "location": "NeXT21 | 高雄市左營區勵志中街002-050號 成交單價 0萬 成交總價 1350萬",
+   "years": 2.9,
+   "area": 43.83
   },
   {
-   "dealDate": "2026-11-30",
-   "district": "鳳山區",
-   "community": "濱湖交響曲",
-   "ptype": "大樓",
-   "totalPrice": 660.0,
-   "location": "濱湖交響曲 | 高雄市鳳山區文澄街052-100號 成交單價 16.31萬 成交總價 660萬",
-   "years": 32.9,
-   "area": 40.46
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 11.0,
-   "location": "高雄市鳳山區新庄子段 成交單價 0萬 成交總價 11萬"
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "苓雅區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 310.0,
-   "location": "高雄市苓雅區武仁街129巷1弄001-049號 成交單價 12.38萬 成交總價 310萬",
-   "years": 47.9,
-   "area": 25.04
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "仁武區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 2700.0,
-   "location": "高雄市仁武區同和路25巷002-050號 成交單價 27.51萬 成交總價 2700萬",
-   "years": 12.9,
-   "area": 98.14
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "三民區",
-   "community": "京華庭園",
-   "ptype": "大樓",
-   "totalPrice": 780.0,
-   "location": "京華庭園 | 高雄市三民區大豐二路401-449號 成交單價 14.58萬 成交總價 780萬",
-   "years": 37.9,
-   "area": 53.48
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "楠梓區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 5400.0,
-   "location": "高雄市楠梓區大學二十二街002-050號 成交單價 32.8萬 成交總價 5400萬",
-   "years": 5.6,
-   "area": 164.61
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "三民區",
-   "community": "名人大廈",
-   "ptype": "大樓",
-   "totalPrice": 588.0,
-   "location": "名人大廈 | 高雄市三民區鼎山街551-599號 成交單價 18.38萬 成交總價 588萬",
-   "years": 36.9,
-   "area": 31.99
-  },
-  {
-   "dealDate": "2026-11-30",
+   "dealDate": "2026-12-07",
    "district": "左營區",
-   "community": "浪琴嶼",
+   "community": "侏儸紀庭園",
    "ptype": "大樓",
-   "totalPrice": 1045.0,
-   "location": "浪琴嶼 | 高雄市左營區城峰路002-050號 成交單價 0萬 成交總價 1045萬",
-   "years": 18.7,
-   "area": 38.27
-  },
-  {
-   "dealDate": "2026-11-30",
-   "district": "鼓山區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 380.0,
-   "location": "高雄市鼓山區翠華路110巷001-049號 成交單價 22.29萬 成交總價 380萬",
-   "years": 47.5,
-   "area": 17.05
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "新興區",
-   "community": "亞信世界大樓",
-   "ptype": "大樓",
-   "totalPrice": 292.0,
-   "location": "亞信世界大樓 | 高雄市新興區林森一路163號9樓之1 成交單價 28.68萬 成交總價 292萬",
-   "years": 47.8,
-   "area": 10.18
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "三民區",
-   "community": "河堤世界",
-   "ptype": "大樓",
-   "totalPrice": 810.0,
-   "location": "河堤世界 | 高雄市三民區民族一路503巷002-050號 成交單價 0萬 成交總價 810萬",
-   "years": 2.1,
-   "area": 29.22
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "仁武區",
-   "community": "可麗都",
-   "ptype": "大樓",
-   "totalPrice": 1040.0,
-   "location": "可麗都 | 高雄市仁武區八德東路252-300號 成交單價 22.97萬 成交總價 1040萬",
-   "years": 4.1,
-   "area": 45.27
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "鳳山區",
-   "community": "綠百代",
-   "ptype": "大樓",
-   "totalPrice": 436.0,
-   "location": "綠百代 | 高雄市鳳山區武松街151-199號 成交單價 20.47萬 成交總價 436萬",
-   "years": 31.3,
-   "area": 21.3
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "鼓山區",
-   "community": "恆上君悅",
-   "ptype": "大樓",
-   "totalPrice": 1470.0,
-   "location": "恆上君悅 | 高雄市鼓山區馬卡道路401-449號 成交單價 0萬 成交總價 1470萬",
-   "years": 21.0,
-   "area": 43.05
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "楠梓區",
-   "community": "浪漫滿屋",
-   "ptype": "大樓",
-   "totalPrice": 710.0,
-   "location": "浪漫滿屋 | 高雄市楠梓區興楠路309巷50弄001-049號 成交單價 0萬 成交總價 710萬",
-   "years": 20.2,
-   "area": 35.85
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "楠梓區",
-   "community": "香榭麗城",
-   "ptype": "廠房",
    "totalPrice": 750.0,
-   "location": "香榭麗城 | 高雄市楠梓區新昌街001-049號 成交單價 20.07萬 成交總價 750萬",
-   "years": 29.1,
-   "area": 37.36
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "三民區",
-   "community": "城揚臻幸福",
-   "ptype": "大樓",
-   "totalPrice": 1230.0,
-   "location": "城揚臻幸福 | 高雄市三民區九如一路201-249號 成交單價 0萬 成交總價 1230萬",
-   "years": 10.7,
-   "area": 54.33
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "梓官區",
-   "community": null,
-   "ptype": "其他",
-   "totalPrice": 839.0,
-   "location": "高雄市梓官區梓信段 成交單價 0萬 成交總價 839萬"
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "三民區",
-   "community": "悅讀綠森活II",
-   "ptype": "大樓",
-   "totalPrice": 870.0,
-   "location": "悅讀綠森活II | 高雄市三民區遼寧三街051-099號 成交單價 38.24萬 成交總價 870萬",
-   "years": 6.0,
-   "area": 22.75
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "三民區",
-   "community": "美樹大悅",
-   "ptype": "大樓",
-   "totalPrice": 830.0,
-   "location": "美樹大悅 | 高雄市三民區十全三路002-050號 成交單價 31.51萬 成交總價 830萬",
-   "years": 5.4,
-   "area": 26.34
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "苓雅區",
-   "community": "85大樓",
-   "ptype": "大樓",
-   "totalPrice": 233.0,
-   "location": "85大樓 | 高雄市苓雅區自強三路001-049號 成交單價 19.6萬 成交總價 233萬",
-   "years": 27.7,
-   "area": 11.89
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "岡山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1650.0,
-   "location": "高雄市岡山區平和路002-050號 成交單價 43.77萬 成交總價 1650萬",
-   "years": 73.0,
-   "area": 37.7
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "燕巢區",
-   "community": "燕巢麗景",
-   "ptype": "華廈",
-   "totalPrice": 465.0,
-   "location": "燕巢麗景 | 高雄市燕巢區中民路707巷001-049號 成交單價 9.88萬 成交總價 465萬",
-   "years": 32.6,
-   "area": 47.05
-  },
-  {
-   "dealDate": "2026-12-01",
-   "district": "楠梓區",
-   "community": "蔚藍海",
-   "ptype": "大樓",
-   "totalPrice": 970.0,
-   "location": "蔚藍海 | 高雄市楠梓區大學六十二街051-099號 成交單價 21.09萬 成交總價 970萬",
-   "years": 12.0,
-   "area": 46.0
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "苓雅區",
-   "community": "亞歷山大企業中心",
-   "ptype": "大樓",
-   "totalPrice": 1080.0,
-   "location": "亞歷山大企業中心 | 高雄市苓雅區中正一路252-300號 成交單價 12.02萬 成交總價 1080萬",
-   "years": 37.6,
-   "area": 89.87
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "鳳山區",
-   "community": "棋琴19重奏",
-   "ptype": "大樓",
-   "totalPrice": 930.0,
-   "location": "棋琴19重奏 | 高雄市鳳山區北仁街101-149號 成交單價 23.08萬 成交總價 930萬",
-   "years": 8.2,
-   "area": 40.3
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "苓雅區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1050.0,
-   "location": "高雄市苓雅區漢陽街052-100號 成交單價 39.25萬 成交總價 1050萬",
-   "years": 55.3,
-   "area": 26.75
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "小港區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 20.0,
-   "location": "高雄市小港區港墘段 成交單價 0萬 成交總價 20萬"
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "左營區",
-   "community": "模範生",
-   "ptype": "華廈",
-   "totalPrice": 681.0,
-   "location": "模範生 | 高雄市左營區文恩路001-049號 成交單價 28.01萬 成交總價 681萬",
-   "years": 27.5,
-   "area": 24.31
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "仁武區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 321.0,
-   "location": "高雄市仁武區華北街002-050號 成交單價 12.41萬 成交總價 321萬",
-   "years": 41.4,
-   "area": 25.86
-  },
-  {
-   "dealDate": "2026-12-02",
-   "district": "左營區",
-   "community": "I世界",
-   "ptype": "大樓",
-   "totalPrice": 1300.0,
-   "location": "I世界 | 高雄市左營區鼓山三路351-399號 成交單價 0萬 成交總價 1300萬",
-   "years": 4.7,
-   "area": 42.93
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1280.0,
-   "location": "高雄市三民區安寧街351-399號 成交單價 35.48萬 成交總價 1280萬",
-   "years": 59.0,
-   "area": 36.08
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 2750.0,
-   "location": "高雄市三民區大福街152-200號 成交單價 30.46萬 成交總價 2750萬",
-   "years": 19.3,
-   "area": 90.27
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": "國瓏鶴岡",
-   "ptype": "大樓",
-   "totalPrice": 586.0,
-   "location": "國瓏鶴岡 | 高雄市三民區皓東路76巷002-050號 成交單價 21.43萬 成交總價 586萬",
-   "years": 27.6,
-   "area": 27.35
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 520.0,
-   "location": "高雄市鳳山區竹子腳段 成交單價 0萬 成交總價 520萬"
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 900.0,
-   "location": "高雄市三民區德山街19巷1弄001-049號 成交單價 34.83萬 成交總價 900萬",
-   "years": 47.2,
-   "area": 25.84
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "苓雅區",
-   "community": "仰德森",
-   "ptype": "大樓",
-   "totalPrice": 999.0,
-   "location": "仰德森 | 高雄市苓雅區中正二路002-050號 成交單價 42.38萬 成交總價 999萬",
-   "years": 4.9,
-   "area": 23.57
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "大社區",
-   "community": "幸福學府大樓區",
-   "ptype": "大樓",
-   "totalPrice": 1090.0,
-   "location": "幸福學府大樓區 | 高雄市大社區自由路201-249號 成交單價 0萬 成交總價 1090萬",
-   "years": 9.8,
-   "area": 39.89
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "小港區",
-   "community": "福振豪門大廈",
-   "ptype": "大樓",
-   "totalPrice": 620.0,
-   "location": "福振豪門大廈 | 高雄市小港區宏平路302-350號 成交單價 16.96萬 成交總價 620萬",
-   "years": 31.4,
-   "area": 36.55
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "新興區",
-   "community": "民生一號院/民生1號院",
-   "ptype": "大樓",
-   "totalPrice": 1276.0,
-   "location": "民生一號院/民生1號院 | 高雄市新興區中山一路002-050號 成交單價 0萬 成交總價 1276萬",
-   "years": 0.9,
-   "area": 37.95
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 680.0,
-   "location": "高雄市三民區天津街57巷002-050號 成交單價 28.24萬 成交總價 680萬",
-   "years": 55.2,
-   "area": 24.08
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "苓雅區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 2238.0,
-   "location": "高雄市苓雅區六合路151-199號 成交單價 26.35萬 成交總價 2238萬",
-   "years": 48.5,
-   "area": 84.94
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "苓雅區",
-   "community": "國際港務聯盟",
-   "ptype": "大樓",
-   "totalPrice": 828.0,
-   "location": "國際港務聯盟 | 高雄市苓雅區海邊路051-099號 成交單價 21.03萬 成交總價 828萬",
-   "years": 35.5,
-   "area": 39.38
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "岡山區",
-   "community": null,
-   "ptype": "廠房",
-   "totalPrice": 860.0,
-   "location": "高雄市岡山區灣裡路18巷001-049號 成交單價 20.73萬 成交總價 860萬",
+   "location": "侏儸紀庭園 | 高雄市左營區文強路251-299號 成交單價 20.08萬 成交總價 750萬",
    "years": 31.7,
-   "area": 41.48
+   "area": 37.35
   },
   {
-   "dealDate": "2026-12-03",
-   "district": "鼓山區",
+   "dealDate": "2026-12-07",
+   "district": "前鎮區",
    "community": null,
    "ptype": "公寓",
-   "totalPrice": 520.0,
-   "location": "高雄市鼓山區鼓山三路50巷002-050號 成交單價 22.16萬 成交總價 520萬",
-   "years": 50.1,
-   "area": 23.47
+   "totalPrice": 390.0,
+   "location": "高雄市前鎮區瑞隆路194巷4弄001-049號 成交單價 18.55萬 成交總價 390萬",
+   "years": 46.4,
+   "area": 21.02
   },
   {
-   "dealDate": "2026-12-03",
-   "district": "左營區",
-   "community": "長谷富綠國",
-   "ptype": "大樓",
-   "totalPrice": 929.0,
-   "location": "長谷富綠國 | 高雄市左營區華夏路301-349號 成交單價 21.96萬 成交總價 929萬",
-   "years": 28.1,
-   "area": 42.31
-  },
-  {
-   "dealDate": "2026-12-03",
+   "dealDate": "2026-12-08",
    "district": "三民區",
-   "community": "石琳好來屋大廈",
+   "community": "郡都FOCUS",
    "ptype": "大樓",
-   "totalPrice": 1140.0,
-   "location": "石琳好來屋大廈 | 高雄市三民區河堤路502-550號 成交單價 0萬 成交總價 1140萬",
-   "years": 29.0,
-   "area": 48.67
+   "totalPrice": 680.0,
+   "location": "郡都FOCUS | 高雄市三民區建國三路401-449號 成交單價 34.1萬 成交總價 680萬",
+   "years": 4.8,
+   "area": 19.94
   },
   {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 620.0,
-   "location": "高雄市三民區大興街43巷001-049號 成交單價 29.65萬 成交總價 620萬",
-   "years": 50.5,
-   "area": 20.91
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "岡山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 660.0,
-   "location": "高雄市岡山區華園一路002-050號 成交單價 19.06萬 成交總價 660萬",
-   "years": 38.6,
-   "area": 34.63
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "三民區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 3350.0,
-   "location": "高雄市三民區澄清路501-549號 成交單價 39.38萬 成交總價 3350萬",
-   "years": 47.6,
-   "area": 85.06
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "新興區",
-   "community": "亞洲商務中心",
-   "ptype": "大樓",
-   "totalPrice": 3938.0,
-   "location": "亞洲商務中心 | 高雄市新興區民權一路251-299號 成交單價 19.03萬 成交總價 3938萬",
-   "years": 33.8,
-   "area": 206.95
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "鳳山區",
-   "community": "文山聚滙",
-   "ptype": "大樓",
-   "totalPrice": 1338.0,
-   "location": "文山聚滙 | 高雄市鳳山區文殿街052-100號 成交單價 0萬 成交總價 1338萬",
-   "years": 2.1,
-   "area": 43.07
-  },
-  {
-   "dealDate": "2026-12-03",
-   "district": "鼓山區",
-   "community": "仰德美術館",
-   "ptype": "大樓",
-   "totalPrice": 3050.0,
-   "location": "仰德美術館 | 高雄市鼓山區美術南三路251-299號 成交單價 54.54萬 成交總價 3050萬",
-   "years": 1.4,
-   "area": 55.92
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "左營區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1250.0,
-   "location": "高雄市左營區東門路107巷002-050號 成交單價 51.59萬 成交總價 1250萬",
-   "years": 52.6,
-   "area": 24.23
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "楠梓區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1900.0,
-   "location": "高雄市楠梓區後昌路001-049號 成交單價 75.25萬 成交總價 1900萬",
-   "years": 55.5,
-   "area": 25.25
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "左營區",
-   "community": null,
-   "ptype": "華廈",
-   "totalPrice": 1036.0,
-   "location": "高雄市左營區重立路232巷001-049號 成交單價 37.35萬 成交總價 1036萬",
-   "years": 31.2,
-   "area": 27.74
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 250.0,
-   "location": "高雄市鳳山區四海街11巷002-050號 成交單價 13.05萬 成交總價 250萬",
-   "years": 45.4,
-   "area": 19.15
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "小港區",
-   "community": "和築大夢想家",
-   "ptype": "大樓",
-   "totalPrice": 1650.0,
-   "location": "和築大夢想家 | 高雄市小港區廈莊三街101-149號 成交單價 0萬 成交總價 1650萬",
-   "years": 8.1,
-   "area": 62.33
-  },
-  {
-   "dealDate": "2026-12-04",
+   "dealDate": "2026-12-08",
    "district": "路竹區",
    "community": null,
    "ptype": "土地",
-   "totalPrice": 5240100.0,
-   "location": "高雄市路竹區東安段 成交單價 0萬 成交總價 5240100萬"
+   "totalPrice": 738.0,
+   "location": "高雄市路竹區環球段 成交單價 0萬 成交總價 738萬"
   },
   {
-   "dealDate": "2026-12-04",
-   "district": "前鎮區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 1920.0,
-   "location": "高雄市前鎮區廣西路001-049號 成交單價 41.55萬 成交總價 1920萬",
-   "years": 50.5,
-   "area": 46.21
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "苓雅區",
-   "community": "水精湛",
-   "ptype": "大樓",
-   "totalPrice": 3750.0,
-   "location": "水精湛 | 高雄市苓雅區光華一路301-349號 成交單價 0萬 成交總價 3750萬",
-   "years": 4.1,
-   "area": 89.73
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "前金區",
-   "community": "鳳凰愛河",
-   "ptype": "大樓",
-   "totalPrice": 800.0,
-   "location": "鳳凰愛河 | 高雄市前金區市中一路001-049號 成交單價 0萬 成交總價 800萬",
-   "years": 21.2,
-   "area": 26.13
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "前鎮區",
+   "dealDate": "2026-12-08",
+   "district": "三民區",
    "community": null,
    "ptype": "公寓",
-   "totalPrice": 356.0,
-   "location": "高雄市前鎮區武慶一路248巷002-050號 成交單價 18.09萬 成交總價 356萬",
-   "years": 45.3,
-   "area": 19.68
+   "totalPrice": 710.0,
+   "location": "高雄市三民區有光路101-149號 成交單價 24.48萬 成交總價 710萬",
+   "years": 46.9,
+   "area": 29.0
   },
   {
-   "dealDate": "2026-12-04",
-   "district": "三民區",
-   "community": "郡都當代",
-   "ptype": "大樓",
-   "totalPrice": 950.0,
-   "location": "郡都當代 | 高雄市三民區同盟一路051-099號 成交單價 0萬 成交總價 950萬",
-   "years": 4.2,
-   "area": 24.98
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 750.0,
-   "location": "高雄市鳳山區鳳南路82巷001-049號 成交單價 19.41萬 成交總價 750萬",
-   "years": 52.4,
-   "area": 38.64
-  },
-  {
-   "dealDate": "2026-12-04",
+   "dealDate": "2026-12-08",
    "district": "左營區",
-   "community": "高雄博愛鎮",
-   "ptype": "華廈",
-   "totalPrice": 888.0,
-   "location": "高雄博愛鎮 | 高雄市左營區重愛路102-150號 成交單價 19.91萬 成交總價 888萬",
-   "years": 32.9,
-   "area": 44.59
-  },
-  {
-   "dealDate": "2026-12-04",
-   "district": "橋頭區",
-   "community": "全民萬歲",
+   "community": "森活計劃",
    "ptype": "大樓",
-   "totalPrice": 740.0,
-   "location": "全民萬歲 | 高雄市橋頭區經武路052-100號 成交單價 0萬 成交總價 740萬",
-   "years": 8.0,
-   "area": 33.39
+   "totalPrice": 818.0,
+   "location": "森活計劃 | 高雄市左營區大中二路301-349號 成交單價 19.49萬 成交總價 818萬",
+   "years": 27.2,
+   "area": 41.97
   },
   {
-   "dealDate": "2026-12-04",
+   "dealDate": "2026-12-08",
+   "district": "左營區",
+   "community": "愛丁堡大樓",
+   "ptype": "華廈",
+   "totalPrice": 1090.0,
+   "location": "愛丁堡大樓 | 高雄市左營區民族一路901巷26弄001-049號 成交單價 31.14萬 成交總價 1090萬",
+   "years": 32.5,
+   "area": 35.0
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "左營區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 80.0,
+   "location": "高雄市左營區興隆段 成交單價 0萬 成交總價 80萬"
+  },
+  {
+   "dealDate": "2026-12-08",
    "district": "三民區",
-   "community": "永福大樓",
+   "community": "京典",
+   "ptype": "大樓",
+   "totalPrice": 955.0,
+   "location": "京典 | 高雄市三民區鼎吉街152-200號 成交單價 0萬 成交總價 955萬",
+   "years": 26.3,
+   "area": 40.42
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "苓雅區",
+   "community": "天潤",
+   "ptype": "大樓",
+   "totalPrice": 2356.0,
+   "location": "天潤 | 高雄市苓雅區中正一路202-250號 成交單價 0萬 成交總價 2356萬",
+   "years": 14.5,
+   "area": 75.77
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "三民區",
+   "community": "認真大樓",
+   "ptype": "大樓",
+   "totalPrice": 1040.0,
+   "location": "認真大樓 | 高雄市三民區明誠一路551-599號 成交單價 19.57萬 成交總價 1040萬",
+   "years": 27.5,
+   "area": 53.15
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "三民區",
+   "community": "艾森豪投資廣場",
+   "ptype": "大樓",
+   "totalPrice": 600.0,
+   "location": "艾森豪投資廣場 | 高雄市三民區九如二路551-599號 成交單價 18.65萬 成交總價 600萬",
+   "years": 35.3,
+   "area": 32.18
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "鳥松區",
+   "community": "美麗皇家",
+   "ptype": "大樓",
+   "totalPrice": 300.0,
+   "location": "美麗皇家 | 高雄市鳥松區松埔北巷002-050號 成交單價 12.13萬 成交總價 300萬",
+   "years": 29.9,
+   "area": 24.74
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "歸仁區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 1300.0,
+   "location": "台南市歸仁區六甲路151-199號 成交單價 20.2萬 成交總價 1300萬",
+   "years": 38.1,
+   "area": 64.37
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "楠梓區",
+   "community": "圓園緣",
    "ptype": "大樓",
    "totalPrice": 628.0,
-   "location": "永福大樓 | 高雄市三民區九如二路151-199號 成交單價 26.54萬 成交總價 628萬",
-   "years": 42.5,
-   "area": 23.66
+   "location": "圓園緣 | 高雄市楠梓區壽民路202-250號 成交單價 12.81萬 成交總價 628萬",
+   "years": 32.2,
+   "area": 49.02
   },
   {
-   "dealDate": "2026-12-04",
-   "district": "林園區",
+   "dealDate": "2026-12-08",
+   "district": "三民區",
    "community": null,
    "ptype": "廠房",
-   "totalPrice": 80.0,
-   "location": "高雄市林園區福德段 成交單價 0萬 成交總價 80萬"
+   "totalPrice": 5000.0,
+   "location": "高雄市三民區長明街051-099號 成交單價 101.09萬 成交總價 5000萬",
+   "years": 34.2,
+   "area": 49.46
   },
   {
-   "dealDate": "2026-12-04",
-   "district": "前金區",
-   "community": "香榭麗庭大樓",
+   "dealDate": "2026-12-08",
+   "district": "",
+   "community": "屏東崇仁國宅",
    "ptype": "大樓",
-   "totalPrice": 290.0,
-   "location": "香榭麗庭大樓 | 高雄市前金區河南二路101-149號 成交單價 36.16萬 成交總價 290萬",
-   "years": 36.4,
-   "area": 8.02
+   "totalPrice": 620.0,
+   "location": "屏東崇仁國宅 | 屏東縣屏東市博愛路302-350號 成交單價 12.98萬 成交總價 620萬",
+   "years": 26.7,
+   "area": 47.75
   },
   {
-   "dealDate": "2026-12-05",
-   "district": "小港區",
-   "community": "桂林紅庭",
-   "ptype": "華廈",
-   "totalPrice": 475.0,
-   "location": "桂林紅庭 | 高雄市小港區中安路302-350號 成交單價 12.38萬 成交總價 475萬",
-   "years": 32.5,
-   "area": 38.38
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "仁武區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 1158.0,
-   "location": "高雄市仁武區中華路352-400號 成交單價 19.15萬 成交總價 1158萬",
-   "years": 20.5,
-   "area": 60.46
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "前鎮區",
-   "community": "文化翡翠大樓",
-   "ptype": "大樓",
-   "totalPrice": 1900.0,
-   "location": "文化翡翠大樓 | 高雄市前鎮區育樂路151-199號 成交單價 0萬 成交總價 1900萬",
-   "years": 18.5,
-   "area": 70.99
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "鼓山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 2000.0,
-   "location": "高雄市鼓山區九如四路652-700號 成交單價 37.97萬 成交總價 2000萬",
-   "years": 52.4,
-   "area": 52.68
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "左營區",
-   "community": "早安您好",
-   "ptype": "大樓",
-   "totalPrice": 750.0,
-   "location": "早安您好 | 高雄市左營區重建路052-100號 成交單價 24.39萬 成交總價 750萬",
-   "years": 32.1,
-   "area": 30.75
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "鳥松區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 2780.0,
-   "location": "高雄市鳥松區光華街001-049號 成交單價 40.26萬 成交總價 2780萬",
-   "years": 28.8,
-   "area": 69.05
-  },
-  {
-   "dealDate": "2026-12-05",
-   "district": "楠梓區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 505.0,
-   "location": "高雄市楠梓區德民路952-000號 成交單價 17.39萬 成交總價 505萬",
-   "years": 45.0,
-   "area": 29.04
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "苓雅區",
-   "community": null,
-   "ptype": "公寓",
-   "totalPrice": 700.0,
-   "location": "高雄市苓雅區河北一路001-049號 成交單價 23.66萬 成交總價 700萬",
-   "years": 40.0,
-   "area": 29.59
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1630.0,
-   "location": "高雄市鳳山區立人街101-149號 成交單價 27.74萬 成交總價 1630萬",
-   "years": 14.4,
-   "area": 58.75
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "鳳山區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 345.0,
-   "location": "高雄市鳳山區武慶二路201巷1弄002-050號 成交單價 17.55萬 成交總價 345萬",
-   "years": 56.0,
-   "area": 19.66
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "大寮區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 800.0,
-   "location": "高雄市大寮區翁園路051-099號 成交單價 15.02萬 成交總價 800萬",
-   "years": 29.2,
-   "area": 53.28
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "岡山區",
-   "community": "名流世家大樓",
-   "ptype": "大樓",
-   "totalPrice": 565.0,
-   "location": "名流世家大樓 | 高雄市岡山區公園西路三段84巷001-049號 成交單價 16.16萬 成交總價 565萬",
-   "years": 32.3,
-   "area": 34.97
-  },
-  {
-   "dealDate": "2026-12-06",
+   "dealDate": "2026-12-08",
    "district": "三民區",
-   "community": "達麗上東京",
+   "community": "梵塞荷大樓",
    "ptype": "大樓",
-   "totalPrice": 948.0,
-   "location": "達麗上東京 | 高雄市三民區鼎強街052-100號 成交單價 0萬 成交總價 948萬",
-   "years": 3.6,
-   "area": 23.19
+   "totalPrice": 1968.0,
+   "location": "梵塞荷大樓 | 高雄市三民區自立一路051-099號 成交單價 20.21萬 成交總價 1968萬",
+   "years": 28.1,
+   "area": 97.36
   },
   {
-   "dealDate": "2026-12-06",
-   "district": "鳳山區",
-   "community": "富邦大無疆",
-   "ptype": "大樓",
-   "totalPrice": 1450.0,
-   "location": "富邦大無疆 | 高雄市鳳山區和德街151-199號 成交單價 0萬 成交總價 1450萬",
-   "years": 6.0,
-   "area": 48.45
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "左營區",
-   "community": "京都",
-   "ptype": "華廈",
-   "totalPrice": 960.0,
-   "location": "京都 | 高雄市左營區文學路251-299號 成交單價 25.62萬 成交總價 960萬",
-   "years": 26.9,
-   "area": 37.47
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "湖內區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 1620.0,
-   "location": "高雄市湖內區大湖段 成交單價 0萬 成交總價 1620萬"
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "鳳山區",
-   "community": "祥祥城",
-   "ptype": "大樓",
-   "totalPrice": 1550.0,
-   "location": "祥祥城 | 高雄市鳳山區中正路201-249號 成交單價 0萬 成交總價 1550萬",
-   "years": 6.8,
-   "area": 46.79
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "大社區",
-   "community": "皇家旺博市NO5",
-   "ptype": "華廈",
-   "totalPrice": 600.0,
-   "location": "皇家旺博市NO5 | 高雄市大社區民生路152-200號 成交單價 27.25萬 成交總價 600萬",
-   "years": 3.3,
-   "area": 22.02
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "鼓山區",
-   "community": "百星侯爵大廈管理委員會",
-   "ptype": "大樓",
-   "totalPrice": 980.0,
-   "location": "百星侯爵大廈管理委員會 | 高雄市鼓山區裕誠路051-099號 成交單價 20.31萬 成交總價 980萬",
-   "years": 37.5,
-   "area": 48.26
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "苓雅區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 720.0,
-   "location": "高雄市苓雅區廣東一街16巷001-049號 成交單價 40.04萬 成交總價 720萬",
-   "years": 54.0,
-   "area": 17.98
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "楠梓區",
-   "community": null,
-   "ptype": "透天",
-   "totalPrice": 1198.0,
-   "location": "高雄市楠梓區南昌街32巷17弄002-050號 成交單價 21.85萬 成交總價 1198萬",
-   "years": 28.8,
-   "area": 54.84
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "三民區",
-   "community": "遠雄峰蘊",
-   "ptype": "大樓",
-   "totalPrice": 1470.0,
-   "location": "遠雄峰蘊 | 高雄市三民區九如一路 成交單價 0萬 成交總價 1470萬",
-   "area": 39.97
-  },
-  {
-   "dealDate": "2026-12-06",
-   "district": "仁武區",
-   "community": null,
-   "ptype": "土地",
-   "totalPrice": 3200.0,
-   "location": "高雄市仁武區永新二街83巷002-050號 成交單價 32.97萬 成交總價 3200萬",
-   "years": 13.0,
-   "area": 97.07
-  },
-  {
-   "dealDate": "2026-12-06",
+   "dealDate": "2026-12-08",
    "district": "楠梓區",
    "community": "菁英會館雄二",
    "ptype": "華廈",
-   "totalPrice": 170.0,
-   "location": "菁英會館雄二 | 高雄市楠梓區安泰街182巷001-049號 成交單價 23.1萬 成交總價 170萬",
+   "totalPrice": 160.0,
+   "location": "菁英會館雄二 | 高雄市楠梓區安泰街182巷001-049號 成交單價 21.74萬 成交總價 160萬",
    "years": 22.7,
    "area": 7.36
   },
   {
-   "dealDate": "2026-12-06",
-   "district": "左營區",
-   "community": "侏儸紀庭園",
+   "dealDate": "2026-12-08",
+   "district": "前鎮區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1030.0,
+   "location": "高雄市前鎮區崗山南街428巷002-050號 成交單價 25.05萬 成交總價 1030萬",
+   "years": 49.1,
+   "area": 41.12
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "佳里區",
+   "community": null,
+   "ptype": "其他",
+   "totalPrice": 908.8,
+   "location": "台南市佳里區同安寮段 成交單價 0萬 成交總價 908.8萬"
+  },
+  {
+   "dealDate": "2026-12-08",
+   "district": "鳳山區",
+   "community": "鳳凰Young",
    "ptype": "大樓",
+   "totalPrice": 538.0,
+   "location": "鳳凰Young | 高雄市鳳山區鳳頂路201-249號 成交單價 25.03萬 成交總價 538萬",
+   "years": 7.4,
+   "area": 21.49
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "左營區",
+   "community": "博愛豪景",
+   "ptype": "大樓",
+   "totalPrice": 720.0,
+   "location": "博愛豪景 | 高雄市左營區孟子路601-649號 成交單價 18.85萬 成交總價 720萬",
+   "years": 31.6,
+   "area": 38.2
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "小港區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 330.0,
+   "location": "高雄市小港區民益路73巷001-049號 成交單價 10.58萬 成交總價 330萬",
+   "years": 45.0,
+   "area": 31.18
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "三民區",
+   "community": "國泰頤河",
+   "ptype": "大樓",
+   "totalPrice": 2658.0,
+   "location": "國泰頤河 | 高雄市三民區建國三路 成交單價 0萬 成交總價 2658萬",
+   "area": 64.06
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "前金區",
+   "community": "中華總統套房大樓",
+   "ptype": "大樓",
+   "totalPrice": 285.0,
+   "location": "中華總統套房大樓 | 高雄市前金區中華三路201-249號 成交單價 21.28萬 成交總價 285萬",
+   "years": 31.4,
+   "area": 13.39
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "鳳山區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 800.0,
+   "location": "高雄市鳳山區新樂街76巷001-049號 成交單價 16.74萬 成交總價 800萬",
+   "years": 51.3,
+   "area": 47.78
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "左營區",
+   "community": "青年希望富貴樓",
+   "ptype": "大樓",
+   "totalPrice": 748.0,
+   "location": "青年希望富貴樓 | 高雄市左營區孟子路551-599號 成交單價 22.74萬 成交總價 748萬",
+   "years": 31.0,
+   "area": 32.9
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "鼓山區",
+   "community": "皇邑",
+   "ptype": "大樓",
+   "totalPrice": 3400.0,
+   "location": "皇邑 | 高雄市鼓山區美術館路151-199號 成交單價 46.08萬 成交總價 3400萬",
+   "years": 20.6,
+   "area": 73.78
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "梓官區",
+   "community": "興麗盟璟悅",
+   "ptype": "透天",
+   "totalPrice": 1500.0,
+   "location": "興麗盟璟悅 | 高雄市梓官區中崙路113巷051-099號 成交單價 25.44萬 成交總價 1500萬",
+   "years": 7.7,
+   "area": 58.97
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "鳥松區",
+   "community": "圓山大院",
+   "ptype": "大樓",
+   "totalPrice": 1100.0,
+   "location": "圓山大院 | 高雄市鳥松區澄明街202-250號 成交單價 36.4萬 成交總價 1100萬",
+   "years": 9.5,
+   "area": 30.22
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "前金區",
+   "community": "亞洲聯合大廈",
+   "ptype": "大樓",
+   "totalPrice": 1408.0,
+   "location": "亞洲聯合大廈 | 高雄市前金區大同二路101-149號 成交單價 15.86萬 成交總價 1408萬",
+   "years": 49.2,
+   "area": 88.77
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "苓雅區",
+   "community": "台灣領袖",
+   "ptype": "大樓",
+   "totalPrice": 2330.0,
+   "location": "台灣領袖 | 高雄市苓雅區海邊路001-049號 成交單價 34萬 成交總價 2330萬",
+   "years": 29.9,
+   "area": 68.53
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "苓雅區",
+   "community": "海德堡",
+   "ptype": "大樓",
+   "totalPrice": 880.0,
+   "location": "海德堡 | 高雄市苓雅區武營路651-699號 成交單價 19.34萬 成交總價 880萬",
+   "years": 32.7,
+   "area": 45.51
+  },
+  {
+   "dealDate": "2026-12-09",
+   "district": "前鎮區",
+   "community": "瑞祥NO2瑞隆區",
+   "ptype": "大樓",
+   "totalPrice": 1140.0,
+   "location": "瑞祥NO2瑞隆區 | 高雄市前鎮區班超路001-049號 成交單價 0萬 成交總價 1140萬",
+   "years": 8.8,
+   "area": 40.79
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "鳳山區",
+   "community": "晴天樹",
+   "ptype": "大樓",
+   "totalPrice": 845.0,
+   "location": "晴天樹 | 高雄市鳳山區文化西路70巷002-050號 成交單價 31.25萬 成交總價 845萬",
+   "years": 9.5,
+   "area": 27.04
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "新興區",
+   "community": "禮仁通寶",
+   "ptype": "大樓",
+   "totalPrice": 165.0,
+   "location": "禮仁通寶 | 高雄市新興區七賢二路001-049號 成交單價 16.91萬 成交總價 165萬",
+   "years": 44.3,
+   "area": 9.76
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "苓雅區",
+   "community": "三多貴族",
+   "ptype": "大樓",
+   "totalPrice": 220.0,
+   "location": "三多貴族 | 高雄市苓雅區福建街9巷001-049號 成交單價 24.34萬 成交總價 220萬",
+   "years": 31.5,
+   "area": 9.04
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "前鎮區",
+   "community": "歐洲宮廷",
+   "ptype": "大樓",
+   "totalPrice": 1188.0,
+   "location": "歐洲宮廷 | 高雄市前鎮區民權二路402-450號 成交單價 17.48萬 成交總價 1188萬",
+   "years": 33.9,
+   "area": 67.98
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "鳳山區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 1700.0,
+   "location": "高雄市鳳山區文苑街051-099號 成交單價 42.27萬 成交總價 1700萬",
+   "years": 41.9,
+   "area": 40.22
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "鳳山區",
+   "community": "百立帝國花園廣場",
+   "ptype": "大樓",
+   "totalPrice": 1120.0,
+   "location": "百立帝國花園廣場 | 高雄市鳳山區凱旋路202-250號 成交單價 20.3萬 成交總價 1120萬",
+   "years": 31.5,
+   "area": 55.16
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "前鎮區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 1350.0,
+   "location": "高雄市前鎮區一心二路001-049號 成交單價 28.32萬 成交總價 1350萬",
+   "years": 46.3,
+   "area": 47.67
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "左營區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 836.0,
+   "location": "高雄市左營區重立路232巷001-049號 成交單價 25.95萬 成交總價 836萬",
+   "years": 47.1,
+   "area": 32.22
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "鳳山區",
+   "community": "仁發兩廳院",
+   "ptype": "大樓",
+   "totalPrice": 1350.0,
+   "location": "仁發兩廳院 | 高雄市鳳山區新昌街001-049號 成交單價 0萬 成交總價 1350萬",
+   "years": 6.4,
+   "area": 43.19
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "岡山區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1400.0,
+   "location": "高雄市岡山區大德一路102-150號 成交單價 44.03萬 成交總價 1400萬",
+   "years": 49.3,
+   "area": 31.8
+  },
+  {
+   "dealDate": "2026-12-10",
+   "district": "三民區",
+   "community": "當代五合院",
+   "ptype": "大樓",
+   "totalPrice": 962.0,
+   "location": "當代五合院 | 高雄市三民區建元路9巷001-049號 成交單價 29.81萬 成交總價 962萬",
+   "years": 27.4,
+   "area": 32.27
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "鳳山區",
+   "community": "五甲大興皇邸龍座",
+   "ptype": "華廈",
+   "totalPrice": 628.0,
+   "location": "五甲大興皇邸龍座 | 高雄市鳳山區林森路252-300號 成交單價 17.27萬 成交總價 628萬",
+   "years": 33.2,
+   "area": 36.36
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "橋頭區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 3030.0,
+   "location": "高雄市橋頭區芋林段 成交單價 0萬 成交總價 3030萬"
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "小港區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 580.0,
+   "location": "高雄市小港區山明路307巷052-100號 成交單價 24.61萬 成交總價 580萬",
+   "years": 47.0,
+   "area": 23.57
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "鳥松區",
+   "community": "美麗皇家",
+   "ptype": "大樓",
+   "totalPrice": 343.0,
+   "location": "美麗皇家 | 高雄市鳥松區松埔北巷002-050號 成交單價 13.56萬 成交總價 343萬",
+   "years": 29.9,
+   "area": 25.3
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "苓雅區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1530.0,
+   "location": "高雄市苓雅區凱旋二路101-149號 成交單價 37.85萬 成交總價 1530萬",
+   "years": 54.5,
+   "area": 40.42
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "苓雅區",
+   "community": "都廳苑",
+   "ptype": "大樓",
+   "totalPrice": 8188.0,
+   "location": "都廳苑 | 高雄市苓雅區民權一路051-099號 成交單價 0萬 成交總價 8188萬",
+   "years": 17.1,
+   "area": 260.68
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "旗津區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 418.75,
+   "location": "高雄市旗津區旗津段 成交單價 0萬 成交總價 418.75萬"
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "三民區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 355.0,
+   "location": "高雄市三民區市中一路456巷001-049號 成交單價 9.87萬 成交總價 355萬",
+   "years": 41.1,
+   "area": 35.95
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "前鎮區",
+   "community": "國揚時代/微笑時代(地上權)",
+   "ptype": "大樓",
+   "totalPrice": 758.0,
+   "location": "國揚時代/微笑時代(地上權) | 高雄市前鎮區廣西路201-249號 成交單價 0萬 成交總價 758萬",
+   "years": 8.5,
+   "area": 37.15
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "楠梓區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 288.0,
+   "location": "高雄市楠梓區楠梓舊街001-049號 成交單價 17.38萬 成交總價 288萬",
+   "years": 44.6,
+   "area": 16.57
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "三民區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 420.0,
+   "location": "高雄市三民區鼎仁街002-050號 成交單價 13.66萬 成交總價 420萬",
+   "years": 43.2,
+   "area": 30.74
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "三民區",
+   "community": "城真",
+   "ptype": "大樓",
+   "totalPrice": 790.0,
+   "location": "城真 | 高雄市三民區中華二路252-300號 成交單價 28.58萬 成交總價 790萬",
+   "years": 8.9,
+   "area": 27.64
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "鳥松區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 750.0,
+   "location": "高雄市鳥松區埔仁街002-050號 成交單價 15.74萬 成交總價 750萬",
+   "years": 32.5,
+   "area": 47.65
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "左營區",
+   "community": "自由朗誦",
+   "ptype": "大樓",
+   "totalPrice": 830.0,
+   "location": "自由朗誦 | 高雄市左營區文自路524巷001-049號 成交單價 38.73萬 成交總價 830萬",
+   "years": 1.3,
+   "area": 21.43
+  },
+  {
+   "dealDate": "2026-12-11",
+   "district": "仁武區",
+   "community": "知一二",
+   "ptype": "大樓",
+   "totalPrice": 1345.0,
+   "location": "知一二 | 高雄市仁武區大正路336巷001-049號 成交單價 0萬 成交總價 1345萬",
+   "years": 4.4,
+   "area": 44.77
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "三民區",
+   "community": "淳境",
+   "ptype": "大樓",
+   "totalPrice": 1850.0,
+   "location": "淳境 | 高雄市三民區察哈爾二街001-049號 成交單價 44.05萬 成交總價 1850萬",
+   "years": 2.5,
+   "area": 42.0
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "仁武區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1200.0,
+   "location": "高雄市仁武區五和路352-400號 成交單價 24.02萬 成交總價 1200萬",
+   "years": 34.0,
+   "area": 49.95
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "小港區",
+   "community": "福懋毓秀",
+   "ptype": "大樓",
+   "totalPrice": 1005.0,
+   "location": "福懋毓秀 | 高雄市小港區山明路201-249號 成交單價 0萬 成交總價 1005萬",
+   "years": 13.2,
+   "area": 42.69
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 400.0,
+   "location": "屏東縣九如鄉東都街45巷5弄002-050號 成交單價 12.18萬 成交總價 400萬",
+   "years": 27.1,
+   "area": 32.85
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "三民區",
+   "community": "登豐29/大豐動",
+   "ptype": "大樓",
+   "totalPrice": 788.0,
+   "location": "登豐29/大豐動 | 高雄市三民區大豐二路201-249號 成交單價 37.96萬 成交總價 788萬",
+   "years": 1.0,
+   "area": 20.76
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "鳳山區",
+   "community": "現代京城",
+   "ptype": "大樓",
+   "totalPrice": 968.0,
+   "location": "現代京城 | 高雄市鳳山區海洋二路151-199號 成交單價 23.55萬 成交總價 968萬",
+   "years": 34.2,
+   "area": 41.1
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "鳳山區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 658.0,
+   "location": "高雄市鳳山區福安一街109巷001-049號 成交單價 37.71萬 成交總價 658萬",
+   "years": 50.9,
+   "area": 17.45
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "前鎮區",
+   "community": "萬象之都",
+   "ptype": "大樓",
+   "totalPrice": 263.0,
+   "location": "萬象之都 | 高雄市前鎮區一心二路202-250號 成交單價 22.58萬 成交總價 263萬",
+   "years": 32.2,
+   "area": 11.65
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "前鎮區",
+   "community": "泰嘉水見晴",
+   "ptype": "公寓",
+   "totalPrice": 1315.0,
+   "location": "泰嘉水見晴 | 高雄市前鎮區瑞興街111巷001-049號 成交單價 0萬 成交總價 1315萬",
+   "years": 2.6,
+   "area": 38.83
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "鼓山區",
+   "community": "皇苑逸品苑",
+   "ptype": "大樓",
+   "totalPrice": 3600.0,
+   "location": "皇苑逸品苑 | 高雄市鼓山區美術東二路452-500號 成交單價 0萬 成交總價 3600萬",
+   "years": 14.7,
+   "area": 83.19
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "鳳山區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 430.0,
+   "location": "高雄市鳳山區國民街001-049號 成交單價 19.3萬 成交總價 430萬",
+   "years": 44.7,
+   "area": 22.28
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "三民區",
+   "community": "淳境",
+   "ptype": "大樓",
+   "totalPrice": 1780.0,
+   "location": "淳境 | 高雄市三民區察哈爾二街001-049號 成交單價 39.54萬 成交總價 1780萬",
+   "years": 2.5,
+   "area": 45.02
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "楠梓區",
+   "community": "河畔HAPPY/郡都河畔",
+   "ptype": "大樓",
+   "totalPrice": 620.0,
+   "location": "河畔HAPPY/郡都河畔 | 高雄市楠梓區德富街286巷001-049號 成交單價 0萬 成交總價 620萬",
+   "years": 8.0,
+   "area": 25.75
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "仁武區",
+   "community": "悅讀Ai",
+   "ptype": "大樓",
+   "totalPrice": 1039.0,
+   "location": "悅讀Ai | 高雄市仁武區名山十街151-199號 成交單價 0萬 成交總價 1039萬",
+   "years": 5.2,
+   "area": 41.76
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 635.0,
+   "location": "屏東縣屏東市廣東路1586巷32弄001-049號 成交單價 13.48萬 成交總價 635萬",
+   "years": 24.7,
+   "area": 47.11
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "前鎮區",
+   "community": "君毅正勤國宅",
+   "ptype": "大樓",
+   "totalPrice": 790.0,
+   "location": "君毅正勤國宅 | 高雄市前鎮區中華五路991巷002-050號 成交單價 18.69萬 成交總價 790萬",
+   "years": 32.4,
+   "area": 42.27
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "楠梓區",
+   "community": "龍騰天璽",
+   "ptype": "大樓",
+   "totalPrice": 650.0,
+   "location": "龍騰天璽 | 高雄市楠梓區土庫二路152-200號 成交單價 26.84萬 成交總價 650萬",
+   "years": 12.5,
+   "area": 24.22
+  },
+  {
+   "dealDate": "2026-12-12",
+   "district": "三民區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 390.0,
+   "location": "高雄市三民區大利街36巷002-050號 成交單價 14.4萬 成交總價 390萬",
+   "years": 41.9,
+   "area": 27.08
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鳳山區",
+   "community": "龍騰上河漾",
+   "ptype": "大樓",
+   "totalPrice": 610.0,
+   "location": "龍騰上河漾 | 高雄市鳳山區北昌五街002-050號 成交單價 27.59萬 成交總價 610萬",
+   "years": 13.5,
+   "area": 22.11
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 765.0,
+   "location": "屏東縣枋寮鄉臨海路052-100號 成交單價 13.35萬 成交總價 765萬",
+   "area": 57.32
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 1185.0,
+   "location": "高雄市三民區鼎強街461巷2弄002-050號 成交單價 39.15萬 成交總價 1185萬",
+   "years": 47.2,
+   "area": 30.27
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "苓雅區",
+   "community": null,
+   "ptype": "公寓",
+   "totalPrice": 558.0,
+   "location": "高雄市苓雅區廣東二街2巷001-049號 成交單價 23.94萬 成交總價 558萬",
+   "years": 50.1,
+   "area": 23.31
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "大寮區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 830.0,
+   "location": "高雄市大寮區永芳路002-050號 成交單價 14.59萬 成交總價 830萬",
+   "years": 33.7,
+   "area": 56.87
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "橋頭區",
+   "community": "全民萬歲",
+   "ptype": "大樓",
+   "totalPrice": 715.0,
+   "location": "全民萬歲 | 高雄市橋頭區經武路052-100號 成交單價 24.53萬 成交總價 715萬",
+   "years": 8.0,
+   "area": 29.15
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": "夏樹靜子",
+   "ptype": "華廈",
+   "totalPrice": 805.0,
+   "location": "夏樹靜子 | 高雄市三民區黃興路201-249號 成交單價 23.17萬 成交總價 805萬",
+   "years": 31.5,
+   "area": 34.75
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "苓雅區",
+   "community": "中山大廈",
+   "ptype": "大樓",
+   "totalPrice": 460.0,
+   "location": "中山大廈 | 高雄市苓雅區中山二路451-499號 成交單價 20.93萬 成交總價 460萬",
+   "years": 47.0,
+   "area": 21.98
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "苓雅區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 958.0,
+   "location": "高雄市苓雅區文橫二路93巷001-049號 成交單價 43.33萬 成交總價 958萬",
+   "years": 59.1,
+   "area": 22.11
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鼓山區",
+   "community": "美術川",
+   "ptype": "大樓",
+   "totalPrice": 1350.0,
+   "location": "美術川 | 高雄市鼓山區九如四路552-600號 成交單價 0萬 成交總價 1350萬",
+   "years": 14.1,
+   "area": 44.46
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": "千歲大樓",
+   "ptype": "大樓",
+   "totalPrice": 560.0,
+   "location": "千歲大樓 | 高雄市三民區建國三路451-499號 成交單價 22.55萬 成交總價 560萬",
+   "years": 44.6,
+   "area": 24.83
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鳳山區",
+   "community": "富第名人巷",
+   "ptype": "華廈",
+   "totalPrice": 680.0,
+   "location": "富第名人巷 | 高雄市鳳山區漢慶街82巷002-050號 成交單價 21.22萬 成交總價 680萬",
+   "years": 33.4,
+   "area": 32.04
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鼓山區",
+   "community": "棋琴六重奏",
+   "ptype": "大樓",
+   "totalPrice": 880.0,
+   "location": "棋琴六重奏 | 高雄市鼓山區明誠三路451-499號 成交單價 36.04萬 成交總價 880萬",
+   "years": 20.5,
+   "area": 24.42
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "燕巢區",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 1288.0,
+   "location": "高雄市燕巢區中西路71巷146弄002-050號 成交單價 39.24萬 成交總價 1288萬",
+   "years": 37.7,
+   "area": 32.82
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": "美樹大悅",
+   "ptype": "大樓",
+   "totalPrice": 1300.0,
+   "location": "美樹大悅 | 高雄市三民區十全三路002-050號 成交單價 28.75萬 成交總價 1300萬",
+   "years": 5.4,
+   "area": 45.22
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "橋頭區",
+   "community": null,
+   "ptype": "土地",
    "totalPrice": 625.0,
-   "location": "侏儸紀庭園 | 高雄市左營區文強路251-299號 成交單價 20.81萬 成交總價 625萬",
-   "years": 31.7,
-   "area": 30.03
+   "location": "高雄市橋頭區南溝路二段自力一巷001-049號 成交單價 15.41萬 成交總價 625萬",
+   "years": 45.4,
+   "area": 40.55
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "",
+   "community": null,
+   "ptype": "土地",
+   "totalPrice": 1295.4666,
+   "location": "屏東縣潮州鎮三共段 成交單價 0萬 成交總價 1295.4666萬"
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "阿蓮區",
+   "community": "二高愛蓮",
+   "ptype": "華廈",
+   "totalPrice": 245.0,
+   "location": "二高愛蓮 | 高雄市阿蓮區中正路302-350號 成交單價 8.52萬 成交總價 245萬",
+   "years": 33.5,
+   "area": 28.76
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": "陽明國宅",
+   "ptype": "大樓",
+   "totalPrice": 550.0,
+   "location": "陽明國宅 | 高雄市三民區陽明路302-350號 成交單價 10.73萬 成交總價 550萬",
+   "years": 31.0,
+   "area": 51.24
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "岡山區",
+   "community": "向陽門第二",
+   "ptype": "大樓",
+   "totalPrice": 525.0,
+   "location": "向陽門第二 | 高雄市岡山區竹圍西街252-300號 成交單價 18.17萬 成交總價 525萬",
+   "years": 32.8,
+   "area": 28.89
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "楠梓區",
+   "community": "高雄海專1期",
+   "ptype": "華廈",
+   "totalPrice": 490.0,
+   "location": "高雄海專1期 | 高雄市楠梓區瑞仁路052-100號 成交單價 20.1萬 成交總價 490萬",
+   "years": 34.2,
+   "area": 24.38
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "岡山區",
+   "community": "艾美御花園",
+   "ptype": "大樓",
+   "totalPrice": 550.0,
+   "location": "艾美御花園 | 高雄市岡山區岡山路351-399號 成交單價 26.82萬 成交總價 550萬",
+   "years": 2.3,
+   "area": 20.51
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "大社區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 942.0,
+   "location": "高雄市大社區大社路28巷001-049號 成交單價 16.89萬 成交總價 942萬",
+   "years": 35.6,
+   "area": 55.77
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鳳山區",
+   "community": "鳳山國富D型大廈/五甲國宅",
+   "ptype": "大樓",
+   "totalPrice": 862.0,
+   "location": "鳳山國富D型大廈/五甲國宅 | 高雄市鳳山區新富路590巷001-049號 成交單價 18.25萬 成交總價 862萬",
+   "years": 31.6,
+   "area": 47.22
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "楠梓區",
+   "community": "文陽景湛",
+   "ptype": "大樓",
+   "totalPrice": 1360.0,
+   "location": "文陽景湛 | 高雄市楠梓區大學東路652-700號 成交單價 29.14萬 成交總價 1360萬",
+   "years": 5.7,
+   "area": 46.67
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "三民區",
+   "community": null,
+   "ptype": "透天",
+   "totalPrice": 800.0,
+   "location": "高雄市三民區建武路145巷002-050號 成交單價 35.89萬 成交總價 800萬",
+   "years": 48.4,
+   "area": 22.29
+  },
+  {
+   "dealDate": "2026-12-13",
+   "district": "鹽埕區",
+   "community": "仰德灣",
+   "ptype": "大樓",
+   "totalPrice": 2700.0,
+   "location": "仰德灣 | 高雄市鹽埕區七賢二路452-500號 成交單價 42.88萬 成交總價 2700萬",
+   "years": 3.7,
+   "area": 62.96
   }
  ]
 }
