@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:37:59+08:00",
+ "generatedAt": "2026-12-20T13:38:01+08:00",
  "registeredUntil": "2026-11-30",
  "seasonsOk": [
   "110S1",
@@ -372,7 +372,7 @@
   },
   {
    "district": "三民區",
-   "count": 34935,
+   "count": 34936,
    "years": [
     {
      "year": 1921,
@@ -431,7 +431,7 @@
     },
     {
      "year": 2026,
-     "count": 2266,
+     "count": 2267,
      "file": "kh/kh_三民區_2026.json"
     }
    ]
