@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:38:02+08:00",
+ "generatedAt": "2026-12-31T13:38:00+08:00",
  "registeredUntil": "2026-12-10",
  "seasonsOk": [
   "110S1",
@@ -652,7 +652,7 @@
   },
   {
    "district": "小港區",
-   "count": 11766,
+   "count": 11767,
    "years": [
     {
      "year": 2019,
@@ -691,7 +691,7 @@
     },
     {
      "year": 2026,
-     "count": 793,
+     "count": 794,
      "file": "kh/kh_小港區_2026.json"
     }
    ]
