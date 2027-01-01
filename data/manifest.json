@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T13:38:00+08:00",
- "registeredUntil": "2026-12-10",
+ "generatedAt": "2027-01-01T13:38:10+08:00",
+ "registeredUntil": "2026-12-20",
  "seasonsOk": [
   "110S1",
   "110S2",
@@ -24,7 +24,8 @@
   "114S4",
   "115S1",
   "115S2",
-  "115S3"
+  "115S3",
+  "115S4"
  ],
  "seasonsFailed": [],
  "sixCities": [
@@ -62,7 +63,7 @@
  "districts": [
   {
    "district": "林園區",
-   "count": 4535,
+   "count": 4550,
    "years": [
     {
      "year": 2019,
@@ -96,19 +97,19 @@
     },
     {
      "year": 2025,
-     "count": 497,
+     "count": 498,
      "file": "kh/kh_林園區_2025.json"
     },
     {
      "year": 2026,
-     "count": 381,
+     "count": 395,
      "file": "kh/kh_林園區_2026.json"
     }
    ]
   },
   {
    "district": "左營區",
-   "count": 22568,
+   "count": 22605,
    "years": [
     {
      "year": 1996,
@@ -167,19 +168,19 @@
     },
     {
      "year": 2025,
-     "count": 1638,
+     "count": 1640,
      "file": "kh/kh_左營區_2025.json"
     },
     {
      "year": 2026,
-     "count": 1329,
+     "count": 1364,
      "file": "kh/kh_左營區_2026.json"
     }
    ]
   },
   {
    "district": "鳥松區",
-   "count": 3017,
+   "count": 3026,
    "years": [
     {
      "year": 2019,
@@ -213,19 +214,19 @@
     },
     {
      "year": 2025,
-     "count": 303,
+     "count": 306,
      "file": "kh/kh_鳥松區_2025.json"
     },
     {
      "year": 2026,
-     "count": 263,
+     "count": 269,
      "file": "kh/kh_鳥松區_2026.json"
     }
    ]
   },
   {
    "district": "苓雅區",
-   "count": 18463,
+   "count": 18517,
    "years": [
     {
      "year": 2014,
@@ -269,12 +270,12 @@
     },
     {
      "year": 2023,
-     "count": 2718,
+     "count": 2720,
      "file": "kh/kh_苓雅區_2023.json"
     },
     {
      "year": 2024,
-     "count": 3062,
+     "count": 3063,
      "file": "kh/kh_苓雅區_2024.json"
     },
     {
@@ -284,14 +285,14 @@
     },
     {
      "year": 2026,
-     "count": 1482,
+     "count": 1533,
      "file": "kh/kh_苓雅區_2026.json"
     }
    ]
   },
   {
    "district": "楠梓區",
-   "count": 30000,
+   "count": 30070,
    "years": [
     {
      "year": 1930,
@@ -350,29 +351,29 @@
     },
     {
      "year": 2023,
-     "count": 4786,
+     "count": 4797,
      "file": "kh/kh_楠梓區_2023.json"
     },
     {
      "year": 2024,
-     "count": 7337,
+     "count": 7354,
      "file": "kh/kh_楠梓區_2024.json"
     },
     {
      "year": 2025,
-     "count": 2019,
+     "count": 2020,
      "file": "kh/kh_楠梓區_2025.json"
     },
     {
      "year": 2026,
-     "count": 1741,
+     "count": 1782,
      "file": "kh/kh_楠梓區_2026.json"
     }
    ]
   },
   {
    "district": "三民區",
-   "count": 35076,
+   "count": 35162,
    "years": [
     {
      "year": 1921,
@@ -416,12 +417,12 @@
     },
     {
      "year": 2023,
-     "count": 5102,
+     "count": 5103,
      "file": "kh/kh_三民區_2023.json"
     },
     {
      "year": 2024,
-     "count": 8472,
+     "count": 8473,
      "file": "kh/kh_三民區_2024.json"
     },
     {
@@ -431,14 +432,14 @@
     },
     {
      "year": 2026,
-     "count": 2375,
+     "count": 2459,
      "file": "kh/kh_三民區_2026.json"
     }
    ]
   },
   {
    "district": "鳳山區",
-   "count": 26626,
+   "count": 26708,
    "years": [
     {
      "year": 1922,
@@ -482,34 +483,34 @@
     },
     {
      "year": 2022,
-     "count": 4033,
+     "count": 4035,
      "file": "kh/kh_鳳山區_2022.json"
     },
     {
      "year": 2023,
-     "count": 4501,
+     "count": 4513,
      "file": "kh/kh_鳳山區_2023.json"
     },
     {
      "year": 2024,
-     "count": 5770,
+     "count": 5789,
      "file": "kh/kh_鳳山區_2024.json"
     },
     {
      "year": 2025,
-     "count": 2281,
+     "count": 2280,
      "file": "kh/kh_鳳山區_2025.json"
     },
     {
      "year": 2026,
-     "count": 1848,
+     "count": 1898,
      "file": "kh/kh_鳳山區_2026.json"
     }
    ]
   },
   {
    "district": "大寮區",
-   "count": 8425,
+   "count": 8439,
    "years": [
     {
      "year": 2019,
@@ -548,14 +549,14 @@
     },
     {
      "year": 2026,
-     "count": 547,
+     "count": 561,
      "file": "kh/kh_大寮區_2026.json"
     }
    ]
   },
   {
    "district": "橋頭區",
-   "count": 11024,
+   "count": 11044,
    "years": [
     {
      "year": 2017,
@@ -579,7 +580,7 @@
     },
     {
      "year": 2021,
-     "count": 1071,
+     "count": 1072,
      "file": "kh/kh_橋頭區_2021.json"
     },
     {
@@ -589,12 +590,12 @@
     },
     {
      "year": 2023,
-     "count": 3459,
+     "count": 3470,
      "file": "kh/kh_橋頭區_2023.json"
     },
     {
      "year": 2024,
-     "count": 2688,
+     "count": 2690,
      "file": "kh/kh_橋頭區_2024.json"
     },
     {
@@ -604,14 +605,14 @@
     },
     {
      "year": 2026,
-     "count": 422,
+     "count": 428,
      "file": "kh/kh_橋頭區_2026.json"
     }
    ]
   },
   {
    "district": "湖內區",
-   "count": 2244,
+   "count": 2252,
    "years": [
     {
      "year": 2020,
@@ -630,12 +631,12 @@
     },
     {
      "year": 2023,
-     "count": 492,
+     "count": 495,
      "file": "kh/kh_湖內區_2023.json"
     },
     {
      "year": 2024,
-     "count": 557,
+     "count": 561,
      "file": "kh/kh_湖內區_2024.json"
     },
     {
@@ -645,14 +646,14 @@
     },
     {
      "year": 2026,
-     "count": 142,
+     "count": 143,
      "file": "kh/kh_湖內區_2026.json"
     }
    ]
   },
   {
    "district": "小港區",
-   "count": 11767,
+   "count": 11799,
    "years": [
     {
      "year": 2019,
@@ -676,7 +677,7 @@
     },
     {
      "year": 2023,
-     "count": 2669,
+     "count": 2670,
      "file": "kh/kh_小港區_2023.json"
     },
     {
@@ -691,14 +692,14 @@
     },
     {
      "year": 2026,
-     "count": 794,
+     "count": 825,
      "file": "kh/kh_小港區_2026.json"
     }
    ]
   },
   {
    "district": "新興區",
-   "count": 7479,
+   "count": 7492,
    "years": [
     {
      "year": 2018,
@@ -742,14 +743,14 @@
     },
     {
      "year": 2026,
-     "count": 521,
+     "count": 534,
      "file": "kh/kh_新興區_2026.json"
     }
    ]
   },
   {
    "district": "仁武區",
-   "count": 14204,
+   "count": 14248,
    "years": [
     {
      "year": 2012,
@@ -783,12 +784,12 @@
     },
     {
      "year": 2023,
-     "count": 3052,
+     "count": 3054,
      "file": "kh/kh_仁武區_2023.json"
     },
     {
      "year": 2024,
-     "count": 3413,
+     "count": 3414,
      "file": "kh/kh_仁武區_2024.json"
     },
     {
@@ -798,14 +799,14 @@
     },
     {
      "year": 2026,
-     "count": 848,
+     "count": 889,
      "file": "kh/kh_仁武區_2026.json"
     }
    ]
   },
   {
    "district": "鹽埕區",
-   "count": 2994,
+   "count": 2996,
    "years": [
     {
      "year": 2018,
@@ -849,14 +850,14 @@
     },
     {
      "year": 2026,
-     "count": 167,
+     "count": 169,
      "file": "kh/kh_鹽埕區_2026.json"
     }
    ]
   },
   {
    "district": "前鎮區",
-   "count": 12762,
+   "count": 12815,
    "years": [
     {
      "year": 2017,
@@ -885,12 +886,12 @@
     },
     {
      "year": 2022,
-     "count": 2017,
+     "count": 2018,
      "file": "kh/kh_前鎮區_2022.json"
     },
     {
      "year": 2023,
-     "count": 1834,
+     "count": 1838,
      "file": "kh/kh_前鎮區_2023.json"
     },
     {
@@ -900,19 +901,19 @@
     },
     {
      "year": 2025,
-     "count": 1421,
+     "count": 1422,
      "file": "kh/kh_前鎮區_2025.json"
     },
     {
      "year": 2026,
-     "count": 1263,
+     "count": 1310,
      "file": "kh/kh_前鎮區_2026.json"
     }
    ]
   },
   {
    "district": "岡山區",
-   "count": 5952,
+   "count": 5970,
    "years": [
     {
      "year": 2007,
@@ -951,7 +952,7 @@
     },
     {
      "year": 2024,
-     "count": 1091,
+     "count": 1093,
      "file": "kh/kh_岡山區_2024.json"
     },
     {
@@ -961,14 +962,14 @@
     },
     {
      "year": 2026,
-     "count": 347,
+     "count": 363,
      "file": "kh/kh_岡山區_2026.json"
     }
    ]
   },
   {
    "district": "旗山區",
-   "count": 1052,
+   "count": 1056,
    "years": [
     {
      "year": 2019,
@@ -1007,19 +1008,24 @@
     },
     {
      "year": 2026,
-     "count": 108,
+     "count": 112,
      "file": "kh/kh_旗山區_2026.json"
     }
    ]
   },
   {
    "district": "鼓山區",
-   "count": 16110,
+   "count": 16205,
    "years": [
     {
      "year": 1922,
      "count": 1,
      "file": "kh/kh_鼓山區_1922.json"
+    },
+    {
+     "year": 2016,
+     "count": 1,
+     "file": "kh/kh_鼓山區_2016.json"
     },
     {
      "year": 2017,
@@ -1038,22 +1044,22 @@
     },
     {
      "year": 2021,
-     "count": 4441,
+     "count": 4491,
      "file": "kh/kh_鼓山區_2021.json"
     },
     {
      "year": 2022,
-     "count": 2310,
+     "count": 2317,
      "file": "kh/kh_鼓山區_2022.json"
     },
     {
      "year": 2023,
-     "count": 2416,
+     "count": 2419,
      "file": "kh/kh_鼓山區_2023.json"
     },
     {
      "year": 2024,
-     "count": 2980,
+     "count": 2981,
      "file": "kh/kh_鼓山區_2024.json"
     },
     {
@@ -1063,14 +1069,14 @@
     },
     {
      "year": 2026,
-     "count": 963,
+     "count": 996,
      "file": "kh/kh_鼓山區_2026.json"
     }
    ]
   },
   {
    "district": "前金區",
-   "count": 6514,
+   "count": 6523,
    "years": [
     {
      "year": 2017,
@@ -1119,14 +1125,14 @@
     },
     {
      "year": 2026,
-     "count": 345,
+     "count": 354,
      "file": "kh/kh_前金區_2026.json"
     }
    ]
   },
   {
    "district": "阿蓮區",
-   "count": 724,
+   "count": 727,
    "years": [
     {
      "year": 2019,
@@ -1165,14 +1171,14 @@
     },
     {
      "year": 2026,
-     "count": 77,
+     "count": 80,
      "file": "kh/kh_阿蓮區_2026.json"
     }
    ]
   },
   {
    "district": "大社區",
-   "count": 2921,
+   "count": 2925,
    "years": [
     {
      "year": 2019,
@@ -1206,19 +1212,19 @@
     },
     {
      "year": 2025,
-     "count": 363,
+     "count": 364,
      "file": "kh/kh_大社區_2025.json"
     },
     {
      "year": 2026,
-     "count": 189,
+     "count": 192,
      "file": "kh/kh_大社區_2026.json"
     }
    ]
   },
   {
    "district": "梓官區",
-   "count": 2066,
+   "count": 2072,
    "years": [
     {
      "year": 2020,
@@ -1252,14 +1258,14 @@
     },
     {
      "year": 2026,
-     "count": 108,
+     "count": 114,
      "file": "kh/kh_梓官區_2026.json"
     }
    ]
   },
   {
    "district": "路竹區",
-   "count": 1293,
+   "count": 1297,
    "years": [
     {
      "year": 2019,
@@ -1298,14 +1304,14 @@
     },
     {
      "year": 2026,
-     "count": 121,
+     "count": 125,
      "file": "kh/kh_路竹區_2026.json"
     }
    ]
   },
   {
    "district": "燕巢區",
-   "count": 1723,
+   "count": 1726,
    "years": [
     {
      "year": 2014,
@@ -1354,14 +1360,14 @@
     },
     {
      "year": 2026,
-     "count": 91,
+     "count": 94,
      "file": "kh/kh_燕巢區_2026.json"
     }
    ]
   },
   {
    "district": "大樹區",
-   "count": 1985,
+   "count": 1991,
    "years": [
     {
      "year": 2011,
@@ -1405,7 +1411,7 @@
     },
     {
      "year": 2026,
-     "count": 135,
+     "count": 141,
      "file": "kh/kh_大樹區_2026.json"
     }
    ]
@@ -1499,7 +1505,7 @@
   },
   {
    "district": "彌陀區",
-   "count": 316,
+   "count": 317,
    "years": [
     {
      "year": 2020,
@@ -1533,7 +1539,7 @@
     },
     {
      "year": 2026,
-     "count": 38,
+     "count": 39,
      "file": "kh/kh_彌陀區_2026.json"
     }
    ]
@@ -1581,7 +1587,7 @@
   },
   {
    "district": "茄萣區",
-   "count": 630,
+   "count": 632,
    "years": [
     {
      "year": 2020,
@@ -1615,7 +1621,7 @@
     },
     {
      "year": 2026,
-     "count": 69,
+     "count": 71,
      "file": "kh/kh_茄萣區_2026.json"
     }
    ]
@@ -1658,7 +1664,7 @@
   },
   {
    "district": "旗津區",
-   "count": 229,
+   "count": 233,
    "years": [
     {
      "year": 2020,
@@ -1692,7 +1698,7 @@
     },
     {
      "year": 2026,
-     "count": 30,
+     "count": 34,
      "file": "kh/kh_旗津區_2026.json"
     }
    ]
