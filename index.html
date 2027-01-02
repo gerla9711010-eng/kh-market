@@ -88,9 +88,9 @@ ul.plain{margin:8px 0; padding-left:22px; font-size:18.5px; line-height:1.85; co
 
 .big{font-size:31px;font-weight:800;line-height:1.3;margin:0 0 14px;}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;}
-.tiles div{background:var(--card2);border-radius:13px;padding:12px 6px;text-align:center;}
+.tiles div{background:var(--card2);border-radius:13px;padding:12px 3px;text-align:center;}
 .tiles b{display:block;font-size:25px;font-weight:800;line-height:1.25;white-space:nowrap;}
-.tiles span{font-size:15px;color:var(--ink-soft);font-weight:600;line-height:1.35;display:block;}
+.tiles span{letter-spacing:0;font-size:15px;color:var(--ink-soft);font-weight:600;line-height:1.35;display:block;}
 .card h2{color:var(--ink);}
 svg{width:100%;display:block;} svg text{font-family:inherit;}
 table.t{width:100%;border-collapse:collapse;font-size:18px;font-variant-numeric:tabular-nums;}
@@ -207,6 +207,8 @@ function fmt0(n){ return Math.round(n).toLocaleString('zh-TW'); }
 function chg(v){ return v==null ? '—' : v===0 ? '持平' : (v>0?'▲ ':'▼ ')+Math.abs(v).toFixed(1)+'%'; }
 function rocD(d){ return (d.slice(0,4)-1911)+d.slice(4).replace(/-/g,'/'); }
 function roc(q){ return (q.slice(0,4)-1911)+'Q'+q.slice(5); }
+// 資料最新一季不是今年（過完年、新一季還沒公布）：「去年」會指錯年，改寫明年份
+function isOld(rocY){ return rocY!==new Date().getFullYear()-1911; }
 
 function showPanel(name){
   document.querySelectorAll('.tabbtn').forEach(function(b){ b.classList.toggle('active', b.dataset.panel===name); });
@@ -256,12 +258,14 @@ function renderNow(m){
   var h=m.headline, Q=m.quarters, last=Q[Q.length-1], at={};
   Q.forEach(function(q,i){ at[q.q]=i; });
   var mon={1:'1～3月',2:'4～6月',3:'7～9月',4:'10～12月'}[last.q.slice(5)];
+  var y=last.q.slice(0,4)-1911, old=isOld(y);
+  if(old) mon=y+'年<br>'+mon;
   $('asOf').textContent='成交登記到 '+rocD(m.registeredUntil);
-  $('headline').innerHTML=h.price+'<br>'+h.volume;
+  $('headline').innerHTML=h.price+'<br>'+(old ? h.volume.replace('去年','前一年') : h.volume);
   $('tiles').innerHTML=
     '<div><b>'+last.m.toFixed(1)+'</b><span>萬/坪<br>'+mon+'</span></div>'+
     '<div><b>'+chg(m.year)+'</b><span>同一棟樓<br>近一年</span></div>'+
-    '<div><b>'+fmt0(last.n)+'</b><span>'+mon+'成交<br>去年 '+fmt0(m.lastYearN)+'</span></div>';
+    '<div><b>'+fmt0(last.n)+'</b><span>'+mon+'成交<br>'+(old ? (y-1)+'年 ' : '去年 ')+fmt0(m.lastYearN)+'</span></div>';
   var zt=function(v){ return Math.abs(v)<1 ? '持平' : (v>0?'漲 ':'跌 ')+Math.abs(v).toFixed(0)+'%'; };
   lineChart($('idxChart'), Q.map(function(q){ return {q:roc(q.q), v:q.i, tip:'指數 '+q.i+'，'+q.n+' 筆'}; }),
     m.stages.map(function(s){ return {a:at[s.a], b:at[s.b], tag:s.tag, txt:zt(s.price)}; }));
@@ -281,7 +285,7 @@ function renderMacro(){
   var ss=Array.from(new Set(M.map(function(m){return m.season;}))).sort(), cur=ss[ss.length-1], ly=(cur.slice(0,3)-1)+cur.slice(3);
   var get=function(c,s){ return M.find(function(m){ return m.city===c && m.season===s; }); };
   $('macroTitle').textContent=cur.replace('S','年第')+'季（登記）';
-  $('macroTable').innerHTML='<tr><th>縣市</th><th>成交筆數</th><th>比去年</th><th>萬/坪</th></tr>'+
+  $('macroTable').innerHTML='<tr><th>縣市</th><th>成交筆數</th><th>'+(isOld(+cur.slice(0,3)) ? '比'+(cur.slice(0,3)-1)+'年' : '比去年')+'</th><th>萬/坪</th></tr>'+
     Object.keys(names).filter(function(c){ return (all||six.indexOf(c)>=0) && get(c,cur); })
     .sort(function(a,b){ return get(b,cur).count-get(a,cur).count; }).map(function(c){
       var a=get(c,cur), b=get(c,ly);
